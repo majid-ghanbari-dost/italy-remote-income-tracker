@@ -7,12 +7,20 @@
 |---|---|---|
 | محدودیت کار دانشجویی ایتالیا | https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/ | کار پاره‌وقت استخدامی تا ۲۰ ساعت هفتگی و ۱٬۰۴۰ ساعت سالانه |
 | کار خوداشتغالی با مجوز تحصیلی | https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3085 | منبع دولتی ایتالیا می‌گوید مجوز تحصیلی مانع کار خوداشتغالی نیست؛ وضعیت مالیاتی/ثبت‌نام باید جدا بررسی شود |
-| HirexLabs Italy opportunities | https://www.hirexlabs.com/jobs/remote-ai-jobs-italy/ | ۱٬۱۴۳ از ۱٬۵۷۴ نقش در صفحهٔ ایتالیا؛ همهٔ نقش‌ها باید جداگانه بررسی شوند؛ contractor، پرداخت USD |
+| HirexLabs Italy opportunities | https://www.hirexlabs.com/jobs/remote-ai-jobs-italy/ | نقش‌های Remote که ایتالیا را نام برده‌اند؛ همهٔ نقش‌ها باید جداگانه بررسی شوند؛ contractor، پرداخت USD |
 | HirexLabs AI Trainer Physical Sciences | https://www.hirexlabs.com/jobs/ai-trainer-physical-sciences/ | ۶۰ تا ۱۲۰ دلار/ساعت؛ ایتالیا در فهرست؛ حداقل ۱۰ ساعت/هفته؛ نیازمند تجربهٔ عملی فیزیک، AI training و برنامه‌نویسی؛ آخرین تأیید زنده ۸ دسامبر |
 | HirexLabs Persian Audio Contributor | https://www.hirexlabs.com/jobs/bilingual-audio-contributor-persian-english/ | ۳۰ دلار/ساعت؛ ایتالیا مجاز؛ حداقل ۱۰ ساعت/هفته؛ تجربهٔ حرفه‌ای صوتی لازم؛ آخرین تأیید زنده ۹ دسامبر |
 | HirexLabs Physicist Expert | https://www.hirexlabs.com/jobs/physicist-expert/ | ۹۵ دلار/ساعت؛ ایتالیا مجاز؛ حداقل ۱۰ ساعت/هفته؛ تجربهٔ حرفه‌ای تخصصی لازم؛ آخرین تأیید زنده ۲۰ دسامبر |
-| OpenTrain Persian-English Audio Contributor | https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/ | آگهی Open؛ منتشرشده ۹ نوامبر؛ ۵۰ دلار/تسک؛ ایتالیا در فهرست ۹۵ کشور؛ حدود ۱۵ دقیقه؛ تجربهٔ ضبط صدا الزامی نیست؛ روش پرداخت نامشخص |
+| HirexLabs company details | https://www.hirexlabs.com/about/ | شرکت خود را برند HireX، کسب‌وکار ثبت‌شده در Gurugram هند معرفی می‌کند؛ بررسی مستقل مالی/اعتباری جداگانه لازم است |
+| OpenTrain Persian-English Audio Contributor | https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/ | آگهی Open؛ منتشرشده ۹ نوامبر؛ ۵۰ دلار/تسک؛ ایتالیا در فهرست ۹۵ کشور؛ حدود ۱۵ دقیقه؛ تجربهٔ ضبط صدا الزامی نیست |
 | OpenTrain application detail | https://www.opentrain.ai/app/job-detail/cmw9uwt6a00h508l23onorldq?utm_source=www_seo&ch=www_seo | صفحهٔ درخواست رایگان؛ یک تسک، ۳ تا ۵ ظرفیت؛ نام کارفرمای نهایی نمایش داده نشده |
+| OpenTrain payout countries | https://www.opentrain.ai/docs/payments/payout-country-availability/ | ایتالیا در فهرست کشورهای پرداخت Stripe به حساب بانکی محلی است |
+| OpenTrain payout policy | https://www.opentrain.ai/docs/trainers/payments-payouts/ | پرداخت از طریق Stripe به حساب بانکی هم‌نام؛ OpenTrain از دستمزد فرد کمیسیون نمی‌گیرد؛ تبدیل ارز/هزینهٔ بانک ممکن است |
+| OpenTrain anti-scam | https://www.opentrain.ai/docs/trainers/faq/is-it-really-opentrain/ | ثبت‌نام/مصاحبه رایگان؛ پرداخت فقط داخل برنامه به بانک؛ بدون کریپتو/گیفت‌کارت/واتساپ/تلگرام |
+| Upwork eligibility | https://support.upwork.com/hc/en-us/articles/211067778-Who-s-eligible-to-join-and-use-Upwork | افراد مستقر در ایران مجاز نیستند؛ تابعیت ایرانی به‌تنهایی در فهرست عمومی ممنوعیت ذکر نشده؛ محل واقعی و غربالگری تحریم مهم است |
+| Upwork identity/location | https://support.upwork.com/hc/en-us/articles/211067788-How-to-verify-your-identity-and-location | پروفایل و محل واقعی باید با مدارک هویتی/نشانی تطبیق داشته باشد |
+| Upwork Persian audio/video review | https://www.upwork.com/freelance-jobs/apply/Native-Level-Persian-Listener-Review-Short-Audio-and-Video-Narration_~022134377443613288580/ | ۳۰ دلار ثابت، ۱۰ دلار trial paid، Worldwide، منتشرشده ۱۹ دسامبر ۲۰۲۶ |
+| Upwork Persian annotation check | https://www.upwork.com/freelance-jobs/apply/Native-Persian-Farsi-speaker-check-word-word-annotations-short-videos_~022131699683404478097/ | ۵ تا ۱۵ دلار/ساعت، Worldwide، حدود دو هفته قبل از بررسی، ۵۰+ پیشنهاد |
 | Meridial Persian Trilingual AI Trainer | https://job-boards.eu.greenhouse.io/agency/jobs/4678395101 | Worldwide، فارسی+انگلیسی+زبان سوم؛ ۶ تا ۶۵ دلار/ساعت؛ پرداخت نامشخص |
 | Meridial general network | https://www.meridial.ai/ | پروژه‌های علوم، فیزیک، ریاضی و کدنویسی؛ پروژه و نرخ فردی باید تأیید شود |
 | Preply tutor signup (Italian) | https://help.preply.com/it/articles/4175138-iscriviti-come-insegnante | محدودیت همکاری با شهروندان ایران را صریح بیان می‌کند |
@@ -26,8 +34,6 @@
 | ProZ Persian job board | https://www.proz.com/persian-farsi-translation-jobs | آگهی‌های فعال شامل موارد با محدودیت آمریکا/بریتانیا؛ نیاز به بررسی هر صفحه |
 | ProZ Kansas listing | https://www.proz.com/translation-jobs/2286320 | آگهی ۲۳ دسامبر ۲۰۲۶؛ پروژهٔ Kansas و بخشی حضوری؛ برای ایتالیا تأیید نشد |
 | ProZ Tehran VA listing | https://www.proz.com/translation-jobs/2284921 | محل لازم تهران؛ مهلت پیشنهاد ۱۶ دسامبر گذشته؛ حذف |
-| Upwork Persian audio/video review | https://www.upwork.com/freelance-jobs/apply/Native-Level-Persian-Listener-Review-Short-Audio-and-Video-Narration_~022134377443613288580/ | ۳۰ دلار ثابت، ۱۰ دلار trial paid، Worldwide، منتشرشده ۱۹ دسامبر ۲۰۲۶ |
-| Upwork Persian annotation check | https://www.upwork.com/freelance-jobs/apply/Native-Persian-Farsi-speaker-check-word-word-annotations-short-videos_~022131699683404478097/ | ۵ تا ۱۵ دلار/ساعت، Worldwide، حدود دو هفته قبل از بررسی، ۵۰+ پیشنهاد |
 | Prolific country eligibility | https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific | ایتالیا پشتیبانی می‌شود؛ ملاک محل اقامت است، نه تابعیت |
 | Prolific ID verification | https://participant-help.prolific.com/en/articles/445010-verifying-your-identity-faq | مدرک صادرشده در کشور اقامت لازم؛ کارت اقامت پذیرفته می‌شود |
 | Prolific cashout | https://participant-help.prolific.com/en/articles/445062-how-do-i-cash-out-on-prolific | PayPal؛ حداقل برداشت ۶ پوند/۶ دلار |
