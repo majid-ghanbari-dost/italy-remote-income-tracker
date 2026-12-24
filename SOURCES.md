@@ -25,7 +25,7 @@
 | Dals external application | https://app.dals.co.uk/linguist/signup | فرم رسمی درخواست/ثبت‌نام مفسر |
 | Meridial Persian Trilingual AI Trainer | https://job-boards.eu.greenhouse.io/agency/jobs/4678395101 | Worldwide، فارسی+انگلیسی+زبان سوم؛ ۶ تا ۶۵ دلار/ساعت؛ پرداخت نامشخص |
 | Meridial general network | https://www.meridial.ai/ | پروژه‌های علوم، فیزیک، ریاضی و کدنویسی؛ پروژه و نرخ فردی باید تأیید شود |
-| Preply tutor signup (Italian) | https://help.preply.com/it/articles/4175138-iscriviti-come-insegnante | محدودیت همکاری با شهروندان ایران را صریح بیان می‌کند |
+| Preply tutor signup (Italian) | https://help.preply.com/it/articles/4175138-iscriviti-come-insegnante | صفحهٔ ایتالیایی می‌گوید با شهروندان ایران همکاری نمی‌کند؛ صفحهٔ احراز هویت برای افراد مقیم کشور دیگر مسیر مدارک محل اقامت را مطرح می‌کند؛ تعارض رسمی باید از پشتیبانی روشن شود |
 | Preply ID verification | https://help.preply.com/en/articles/4175176-identity-verification-guidelines | صفحهٔ قدیمی‌تر دربارهٔ مدارک کشور محل اقامت توضیح می‌دهد؛ با محدودیت تابعیت صفحهٔ ثبت‌نام باید تعارض را از پشتیبانی پرسید |
 | Preply commission | https://help.preply.com/en/articles/4171383-preply-commission-model | جلسهٔ آزمایشی ۱۰۰٪ کمیسیون؛ جلسات بعدی ۱۸ تا ۳۳٪ |
 | Preply payout | https://help.preply.com/en/articles/15083120-how-to-withdraw-your-earnings | Wise/انتقال بانکی، PayPal، Payoneer، Skrill؛ روش در حساب بررسی شود |
