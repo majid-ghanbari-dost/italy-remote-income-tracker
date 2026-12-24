@@ -1,34 +1,46 @@
-# Sources and Verification Notes
+# منابع و قواعد اعتبارسنجی
+**آخرین بازبینی:** ۲۴ دسامبر ۲۰۲۶
 
-Checked: 2026-12-24. Prefer official platform pages and live application pages over aggregators.
+## منابع رسمی/صفحات آگهی بررسی‌شده در این نوبت
 
-| Claim / source | Primary URL | Notes |
+| موضوع | منبع | نتیجه |
 |---|---|---|
-| Outlier supported countries, primary location and VPN rule | https://outlier.ai/legal/flexible-working-guidelines | Includes Italy, Canada and US; requires identity/location verification; prohibits VPN masking; projects may add country limits. |
-| Outlier current opportunities | https://app.outlier.ai/opportunities | Current opportunity list; availability and rates vary by project. |
-| Outlier example project | https://app.outlier.ai/opportunities/4505041005 | Remote Coding Expertise for AI Training (Swiss-French), country list includes Italy/Canada/US. |
-| Mindrift apply page | https://mindrift.ai/apply | Live opportunities, all-access tasks and stated biweekly payment for accepted work. |
-| Mindrift FAQ | https://mindrift.ai/faq | Country and project limitations; eligibility must be checked. |
-| Mindrift geographic restrictions | https://mindrift.ai/legal/eligibility-and-geographic-restrictions | Iran is restricted; prohibits VPN/proxy location masking; project-specific eligibility applies. |
-| Alignerr FAQ | https://www.alignerr.com/faqs | Worldwide applications where expertise matches open role; assignment depends on assessments/skills. |
-| Clickworker country and payout FAQ | https://support-workplace.clickworker.com/support/solutions/articles/80000671469-is-it-possible-to-work-from-many-countries-all-over-the-world- | Registration may be disabled by country; payment method must be available; SEPA bank payment in SEPA countries. |
-| OneForma projects | https://www.oneforma.com/PROJECTS/ | Project-specific country and language lists; verify each role. |
-| TELUS Canada/US jobs | https://jobs.telusdigital.com/search/jobs/in/country/canada-united-states?cfm5=AI+Community | Current North American part-time remote openings; not automatically open to Italy. |
-| TELUS US evaluator | https://jobs.telusdigital.com/fr/jobs/18225874-evaluator-united-states | US-specific independent contractor role; task pay and estimated earning potential shown on page. |
-| Cohere Canada annotation contract | https://jobs.ashbyhq.com/cohere/a7321948-288c-4e9f-9fbe-2f9ccda07ffa | Canada-only, 16 hours/week, CAD $30/hour. |
-| LILT Canada AI training contributor | https://jobs.ashbyhq.com/lilt-production/1819d958-1eb4-4f5c-b5f2-eba8c1a9da55/ | French Canada remote contract. |
-| HirexLabs Persian/English contributor | https://www.hirexlabs.com/jobs/bilingual-audio-contributor-persian-english/ | Page lists Italy as eligible and $30/hour; confirm still open and approved work terms. |
-| HirexLabs Italy roles | https://www.hirexlabs.com/jobs/remote-ai-jobs-italy/ | Italy-focused role listing page. |
-| uTest | https://www.utest.com/ | Official tester community; individual project conditions vary. |
-| Testlio | https://testlio.com/ | Official testing network; assignment and payment terms vary. |
-| Appen Experts | https://appenexperts.com/ | User-provided official platform entry point; verify project-specific eligibility. |
-| Global App Testing | https://www.globalapptesting.com/testers | Tester entry point; verify country and payment. |
-| RWS TrainAI | https://www.rws.com/artificial-intelligence/train-ai/ | AI data contributor program; project availability varies. |
-| OpenTrain AI Italian jobs | https://www.opentrain.ai/jobs/language/it/ | Aggregated listing page; validate original employer/application link before treating as verified. |
-| RWS US Italian annotator listing | https://builtin.com/job/general-ai-data-annotator-italian-united-states/11595950 | Aggregator listing; US state restrictions; use as a country-restriction example, not Italy lead. |
+| محدودیت کار دانشجویی ایتالیا | https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/ | کار پاره‌وقت استخدامی تا ۲۰ ساعت هفتگی و ۱٬۰۴۰ ساعت سالانه |
+| کار خوداشتغالی با مجوز تحصیلی | https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3085 | منبع دولتی ایتالیا می‌گوید مجوز تحصیلی مانع کار خوداشتغالی نیست؛ وضعیت مالیاتی/ثبت‌نام باید جدا بررسی شود |
+| Meridial Persian Trilingual AI Trainer | https://job-boards.eu.greenhouse.io/agency/jobs/4678395101 | Worldwide، فارسی+انگلیسی+زبان سوم؛ ۶ تا ۶۵ دلار/ساعت؛ پرداخت نامشخص |
+| Meridial general network | https://www.meridial.ai/ | پروژه‌های علوم، فیزیک، ریاضی و کدنویسی؛ پروژه و نرخ فردی باید تأیید شود |
+| Preply tutor signup (Italian) | https://help.preply.com/it/articles/4175138-iscriviti-come-insegnante | محدودیت همکاری با شهروندان ایران را صریح بیان می‌کند |
+| Preply ID verification | https://help.preply.com/en/articles/4175176-identity-verification-guidelines | صفحهٔ قدیمی‌تر دربارهٔ مدارک کشور محل اقامت توضیح می‌دهد؛ با محدودیت تابعیت صفحهٔ ثبت‌نام باید تعارض را از پشتیبانی پرسید |
+| Preply commission | https://help.preply.com/en/articles/4171383-preply-commission-model | جلسهٔ آزمایشی ۱۰۰٪ کمیسیون؛ جلسات بعدی ۱۸ تا ۳۳٪ |
+| Preply payout | https://help.preply.com/en/articles/15083120-how-to-withdraw-your-earnings | Wise/انتقال بانکی، PayPal، Payoneer، Skrill؛ روش در حساب بررسی شود |
+| AsiaLocalize official network | https://asialocalize.com/careers/ | شبکهٔ فریلنسر در ۱۲۰+ زبان |
+| AsiaLocalize Farsi role (third-party job page) | https://www.careers-page.com/asialocalize/job/L9Y9VW74 | Remote worldwide، فارسی/انگلیسی، تجربهٔ تفسیر ترجیحی؛ نرخ و پرداخت نامشخص |
+| Dals Farsi remote EU role | https://www.linkedin.com/jobs/view/remote-interpreter-farsi-persian-language-at-dals-4464332351 | کشورهای اتحادیه اروپا شامل ایتالیا؛ فارسی/انگلیسی؛ قرارداد فریلنسری؛ نرخ نامشخص؛ LinkedIn واسطه |
+| Dals external application | https://app.dals.co.uk/linguist/signup | فرم رسمی درخواست/ثبت‌نام مفسر |
+| ProZ Persian job board | https://www.proz.com/persian-farsi-translation-jobs | آگهی‌های فعال شامل مواردی با محدودیت آمریکا/بریتانیا؛ نیاز به بررسی هر صفحه |
+| ProZ Kansas listing | https://www.proz.com/translation-jobs/2286320 | آگهی ۲۳ دسامبر ۲۰۲۶؛ پروژهٔ Kansas و بخشی حضوری؛ برای ایتالیا تأیید نشد |
+| ProZ Tehran VA listing | https://www.proz.com/translation-jobs/2284921 | محل لازم تهران؛ مهلت پیشنهاد ۱۶ دسامبر گذشته؛ حذف |
+| Upwork Persian audio/video review | https://www.upwork.com/freelance-jobs/apply/Native-Level-Persian-Listener-Review-Short-Audio-and-Video-Narration_~022134377443613288580/ | ۳۰ دلار ثابت، ۱۰ دلار trial paid، Worldwide، منتشرشده ۱۹ دسامبر ۲۰۲۶ |
+| Upwork Persian annotation check | https://www.upwork.com/freelance-jobs/apply/Native-Persian-Farsi-speaker-check-word-word-annotations-short-videos_~022131699683404478097/ | ۵ تا ۱۵ دلار/ساعت، Worldwide، حدود دو هفته قبل از بررسی، ۵۰+ پیشنهاد |
+| Prolific country eligibility | https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific | ایتالیا پشتیبانی می‌شود؛ ملاک محل اقامت است، نه تابعیت |
+| Prolific ID verification | https://participant-help.prolific.com/en/articles/445010-verifying-your-identity-faq | مدرک صادرشده در کشور اقامت لازم؛ کارت اقامت پذیرفته می‌شود |
+| Prolific cashout | https://participant-help.prolific.com/en/articles/445062-how-do-i-cash-out-on-prolific | PayPal؛ حداقل برداشت ۶ پوند/۶ دلار |
+| VoiceLine LS Farsi Interpreter | https://www.voicelinels.com/jobs/english-to-farsi-interpreter-job | Worldwide، فارسی/انگلیسی، نرخ توافقی، بدون حداقل تماس یا درآمد تضمینی؛ فرم مستقیم |
+| Welo Data Farsi AI network | https://jobs.lever.co/weloglobal/bf6b00c0-7ed5-45f6-ac16-be9bf9657eb4/apply | Remote Europe/Worldwide؛ شبکهٔ استعداد، نه آگهی فعال مشخص؛ نرخ نامشخص |
+| TSMG Farsi Data Verification | https://jobs.lever.co/tsmg/27ba735f-a0b6-48e8-8cc4-3c86a86bd15b | فقط متقاضیان حاضر در اوکراین؛ حذف |
+| Mindrift geographic restrictions | https://mindrift.ai/legal/eligibility-and-geographic-restrictions | ایران در فهرست محدودیت جغرافیایی؛ مدرک باید محل اقامت فعلی را نشان دهد؛ پروژه‌ها ممکن است تابعیت را نیز محدود کنند |
+| Mindrift pay and payout | https://mindrift.ai/faq | پرداخت دوبار در ماه؛ Payoneer یا Tipalti/PayPal؛ پروژه‌ای و مبتنی بر پذیرش کار |
+| Outlier country list | https://outlier.ai/legal/flexible-working-guidelines | ایتالیا در فهرست مجاز عمومی؛ احراز هویت و محدودیت‌های پروژه‌ای |
+| Outlier payment | https://outlier.ai/faq | پرداخت هفتگی سه‌شنبه؛ PayPal، AirTM یا ACH طبق دسترسی حساب |
+| Alignerr ID restriction | https://www.alignerr.com/faqs | فقط مدارک هویتی آمریکا پذیرفته می‌شود؛ برای اقامت ایتالیا مانع عملی |
+| uTest payment | https://support.utest.com/csp/csp/csp?id=kb_article_view&sysparm_article=KB0010036 | PayPal/Payoneer یا انتقال بانکی Wise؛ پرداخت دو بار در ماه |
+| uTest supported bank countries | https://support.utest.com/csp?id=kb_article_view&sysparm_article=KB0010884 | ایتالیا در فهرست انتقال بانکی Wise است |
 
-## Verification discipline
-- Re-open each live link before applying; job boards change quickly.
-- Store the date checked and exact eligibility text for every new role.
-- A country in a platform's general supported list does not guarantee a project in that country.
-- Never claim an estimated maximum rate as guaranteed earnings.
+## قواعد اعتبارسنجی
+- هر آگهی باید باز شود؛ نتیجهٔ جست‌وجو به‌تنهایی کافی نیست.
+- کشور محل اقامت و تابعیت دو فیلد جدا هستند. «Worldwide» به معنی پذیرش قطعی همهٔ تابعیت‌ها نیست.
+- اگر نرخ، پرداخت، تاریخ یا مدرک در صفحه نبود، «نامشخص» ثبت شود.
+- لینک واسطه از لینک مستقیم کارفرما جدا علامت‌گذاری شود.
+- آگهی بسته، محدود به کشور دیگر یا نیازمند زبان ایتالیایی از فهرست اقدام حذف شود.
+- برای کارمزد/روش برداشت بازارهای واسطه‌ای، مبلغ خالص بدون اطلاعات حساب و تراکنش تخمین زده نشود.
+- هیچ هزینهٔ ثبت‌نام، خرید اجباری یا پرداخت خارج از پلتفرم پذیرفته نشود.
