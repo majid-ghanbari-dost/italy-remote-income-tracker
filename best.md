@@ -9,7 +9,7 @@
 ## رتبه‌بندی سوگلی‌ها
 
 ### ۱) Dals — مفسر فارسی در اتحادیهٔ اروپا
-<badge>بهترین تطابق زبانی و سطح ورود</badge>
+**برچسب ارزیابی: بهترین تطابق زبانی و سطح ورود**
 
 - **لینک اقدام:** https://app.dals.co.uk/linguist/signup
 - **آگهی مشاهده‌شده:** https://www.linkedin.com/jobs/view/remote-interpreter-farsi-persian-language-at-dals-4464332351
@@ -19,7 +19,7 @@
 - **اقدام پیشنهادی:** اولویت بالا برای پرسیدن نرخ، نوع قرارداد، حداقل/حداکثر ساعات و روش پرداخت، سپس تکمیل درخواست در صورت تأیید.
 
 ### ۲) HirexLabs — AI Trainer (Physical Sciences)
-<badge>بالاترین تطابق تخصصی بالقوه</badge>
+**برچسب ارزیابی: بالاترین تطابق تخصصی بالقوه**
 
 - **لینک مستقیم:** https://www.hirexlabs.com/jobs/ai-trainer-physical-sciences/
 - **تناسب:** کارشناسی فیزیک به‌همراه برنامه‌نویسی و آشنایی با AI با موضوع نقش هم‌راستاست.
@@ -29,7 +29,7 @@
 - **اقدام پیشنهادی:** فقط با رزومهٔ صادقانه و نمونه‌کار قابل ارائه اقدام شود؛ پیش از پذیرش، روش پرداخت به حساب ایتالیا و سقف ساعات قراردادی روشن شود.
 
 ### ۳) OpenTrain AI — Bilingual Audio Contributor (Persian/English)
-<badge>شفاف‌ترین مبلغ برای تسک کوتاه</badge>
+**برچسب ارزیابی: شفاف‌ترین مبلغ برای تسک کوتاه**
 
 - **لینک مستقیم آگهی:** https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/
 - **لینک ثبت‌نام/تسک:** https://www.opentrain.ai/app/job-detail/cmw9uwt6a00h508l23onorldq?utm_source=www_seo&ch=www_seo
