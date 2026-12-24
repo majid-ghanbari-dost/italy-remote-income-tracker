@@ -1,20 +1,17 @@
 # فرصت‌های RWS TrainAI
-
-**وضعیت بررسی:** ۲۴ دسامبر ۲۰۲۶  
-**لینک برنامه:** https://www.rws.com/artificial-intelligence/train-ai/
+**آخرین بررسی:** ۲۴ دسامبر ۲۰۲۶
 
 ## نوع کار
-داده‌های زبانی، حاشیه‌نویسی و برچسب‌گذاری، گفتار، رونویسی و ارزیابی خروجی‌های هوش مصنوعی.
+داده‌های زبانی، برچسب‌گذاری، گفتار، رونویسی و ارزیابی خروجی‌های هوش مصنوعی.
 
-## امکان فعالیت از ایتالیا
+## ایتالیا و شرایط
 پروژه‌ها بر اساس کشور، زبان و تخصص تعریف می‌شوند. باید در آگهی مشخص، ایتالیا و شرایط پرداخت تأیید شود.
 
-## فرصت محدود به آمریکا (برای تفکیک)
-یک آگهی «General AI Data Annotator — Italian» با نرخ ۲۲ دلار در ساعت به‌صورت پاره‌وقت در یک تجمیع‌کنندهٔ آگهی دیده شده، اما به ایالت‌های مشخص آمریکا محدود است و برای ساکن ایتالیا قابل اتکا نیست:
+## نمونهٔ محدود به آمریکا
+آگهی «General AI Data Annotator — Italian» با نرخ ۲۲ دلار در ساعت به‌صورت پاره‌وقت در یک تجمیع‌کننده دیده شده، اما به ایالت‌های مشخص آمریکا محدود است و برای ساکن ایتالیا قابل اتکا نیست:
 https://builtin.com/job/general-ai-data-annotator-italian-united-states/11595950
 
-**برچسب:** CHECK-AT-SIGNUP برای برنامهٔ عمومی؛ COUNTRY-RESTRICTED برای آگهی آمریکا.
+**وضعیت:** برنامهٔ عمومی CHECK-AT-SIGNUP؛ آگهی آمریکا COUNTRY-RESTRICTED.
 
-## منابع
-- برنامهٔ TrainAI: https://www.rws.com/artificial-intelligence/train-ai/
-- آگهی محدود به آمریکا: https://builtin.com/job/general-ai-data-annotator-italian-united-states/11595950
+## لینک
+- TrainAI: https://www.rws.com/artificial-intelligence/train-ai/
