@@ -19,8 +19,10 @@
 | OpenTrain anti-scam | https://www.opentrain.ai/docs/trainers/faq/is-it-really-opentrain/ | ثبت‌نام/مصاحبه رایگان؛ پرداخت فقط داخل برنامه به بانک؛ بدون کریپتو/گیفت‌کارت/واتساپ/تلگرام |
 | Upwork eligibility | https://support.upwork.com/hc/en-us/articles/211067778-Who-s-eligible-to-join-and-use-Upwork | افراد مستقر در ایران مجاز نیستند؛ تابعیت ایرانی به‌تنهایی در فهرست عمومی ممنوعیت ذکر نشده؛ محل واقعی و غربالگری تحریم مهم است |
 | Upwork identity/location | https://support.upwork.com/hc/en-us/articles/211067788-How-to-verify-your-identity-and-location | پروفایل و محل واقعی باید با مدارک هویتی/نشانی تطبیق داشته باشد |
-| Upwork Persian audio/video review | https://www.upwork.com/freelance-jobs/apply/Native-Level-Persian-Listener-Review-Short-Audio-and-Video-Narration_~022134377443613288580/ | ۳۰ دلار ثابت، ۱۰ دلار trial paid، Worldwide، منتشرشده ۱۹ دسامبر ۲۰۲۶ |
+| Upwork Persian audio/video review | https://www.upwork.com/freelance-jobs/apply/Native-Level-Persian-Listener-Review-Short-Audio-and-Video-Narration_~022134377443613288580/ | ۳۰ دلار ثابت، ۱۰ دلار trial paid، Worldwide، منتشرشده ۱۹ دسامبر ۲۰۲۶؛ ۲۰ تا ۵۰ پیشنهاد |
 | Upwork Persian annotation check | https://www.upwork.com/freelance-jobs/apply/Native-Persian-Farsi-speaker-check-word-word-annotations-short-videos_~022131699683404478097/ | ۵ تا ۱۵ دلار/ساعت، Worldwide، حدود دو هفته قبل از بررسی، ۵۰+ پیشنهاد |
+| Dals Farsi remote EU role | https://www.linkedin.com/jobs/view/remote-interpreter-farsi-persian-language-at-dals-4464332351 | کشورهای اتحادیه اروپا شامل ایتالیا؛ Entry-level؛ فارسی/انگلیسی؛ حق کار لازم؛ قرارداد فریلنسری؛ نرخ نامشخص؛ LinkedIn واسطه |
+| Dals external application | https://app.dals.co.uk/linguist/signup | فرم رسمی درخواست/ثبت‌نام مفسر |
 | Meridial Persian Trilingual AI Trainer | https://job-boards.eu.greenhouse.io/agency/jobs/4678395101 | Worldwide، فارسی+انگلیسی+زبان سوم؛ ۶ تا ۶۵ دلار/ساعت؛ پرداخت نامشخص |
 | Meridial general network | https://www.meridial.ai/ | پروژه‌های علوم، فیزیک، ریاضی و کدنویسی؛ پروژه و نرخ فردی باید تأیید شود |
 | Preply tutor signup (Italian) | https://help.preply.com/it/articles/4175138-iscriviti-come-insegnante | محدودیت همکاری با شهروندان ایران را صریح بیان می‌کند |
@@ -29,8 +31,6 @@
 | Preply payout | https://help.preply.com/en/articles/15083120-how-to-withdraw-your-earnings | Wise/انتقال بانکی، PayPal، Payoneer، Skrill؛ روش در حساب بررسی شود |
 | AsiaLocalize official network | https://asialocalize.com/careers/ | شبکهٔ فریلنسر در ۱۲۰+ زبان |
 | AsiaLocalize Farsi role (third-party job page) | https://www.careers-page.com/asialocalize/job/L9Y9VW74 | Remote worldwide، فارسی/انگلیسی، تجربهٔ تفسیر ترجیحی؛ نرخ و پرداخت نامشخص |
-| Dals Farsi remote EU role | https://www.linkedin.com/jobs/view/remote-interpreter-farsi-persian-language-at-dals-4464332351 | کشورهای اتحادیه اروپا شامل ایتالیا؛ فارسی/انگلیسی؛ قرارداد فریلنسری؛ نرخ نامشخص؛ LinkedIn واسطه |
-| Dals external application | https://app.dals.co.uk/linguist/signup | فرم رسمی درخواست/ثبت‌نام مفسر |
 | ProZ Persian job board | https://www.proz.com/persian-farsi-translation-jobs | آگهی‌های فعال شامل موارد با محدودیت آمریکا/بریتانیا؛ نیاز به بررسی هر صفحه |
 | ProZ Kansas listing | https://www.proz.com/translation-jobs/2286320 | آگهی ۲۳ دسامبر ۲۰۲۶؛ پروژهٔ Kansas و بخشی حضوری؛ برای ایتالیا تأیید نشد |
 | ProZ Tehran VA listing | https://www.proz.com/translation-jobs/2284921 | محل لازم تهران؛ مهلت پیشنهاد ۱۶ دسامبر گذشته؛ حذف |
