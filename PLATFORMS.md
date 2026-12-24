@@ -5,7 +5,7 @@
 |---|---|---|---|
 | Meridial | https://www.meridial.ai/ | آگهی فارسی پیدا شد اما زبان سوم می‌خواهد؛ رد | [فایل](opportunities/meridial.md) |
 | italki | https://www.italki.com/ | شرایط پذیرش ایرانی مقیم ایتالیا نامشخص | [فایل](opportunities/italki.md) |
-| Preply | https://preply.com/en/teach | سیاست ثبت‌نام مدرس، همکاری با شهروندان ایران را منع می‌کند | [فایل](opportunities/preply.md) |
+| Preply | https://preply.com/en/teach | صفحات رسمی دربارهٔ تابعیت ایران و مدارک اقامت ایتالیا تعارض دارند؛ تأیید کتبی لازم | [فایل](opportunities/preply.md) |
 | Dals | https://app.dals.co.uk/linguist/signup | آگهی Remote EU شامل ایتالیا؛ نرخ و بازبودن نیازمند تأیید | [فایل](opportunities/dals.md) |
 | AsiaLocalize | https://asialocalize.com/careers/ | شبکهٔ فریلنسر؛ آگهی واسطه‌ای فارسی Remote؛ جزئیات نامشخص | [فایل](opportunities/asialocalize.md) |
 | ProZ | https://www.proz.com/persian-farsi-translation-jobs | آگهی‌های بررسی‌شده مناسب ایتالیا نبودند | [فایل](opportunities/proz.md) |
