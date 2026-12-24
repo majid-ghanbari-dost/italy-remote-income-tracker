@@ -1,34 +1,31 @@
-# Italy Remote Income Tracker
+# پایش درآمد مکمل دورکاری — ایتالیا
 
-A practical opportunity tracker for a person legally resident in Italy seeking flexible remote income (target: roughly €200–€300/month).
+این مخزن برای پایش فرصت‌های واقعی و منعطف کار کامپیوتری از راه دور برای فردی است که **واقعاً در ایتالیا اقامت دارد** و هدف درآمد مکمل حدود ۲۰۰ تا ۳۰۰ یورو در ماه را دنبال می‌کند.
 
-## Principles
-- Prioritize work the Italy-based contributor can personally perform from Italy.
-- Track AI evaluation/data work, software testing, IT/customer support, data entry, language tasks, research, moderation, virtual assistance, and small technical tasks.
-- Distinguish platform registration from a currently open, country-eligible project. A platform account is not a promise of work.
-- Never misstate residence, identity, tax status, or who performs the work. No VPN/geolocation circumvention.
-- Record pay basis, payment method, task availability, country restrictions, application link, evidence URL, and last checked date.
-- Do not pay to apply. Flag any application asking for fees, gift cards, or equipment purchases for review.
-- Do not store identity documents, tax IDs, bank details, or other sensitive personal data here.
+## روش نگهداری
+- برای هر وب‌سایت/پلتفرم یک فایل مستقل فارسی در پوشهٔ `opportunities/` نگهداری می‌شود.
+- هر فرصت شامل شرح فارسی، لینک مستقیم اقدام، منبع، تاریخ بررسی، نرخ و روش پرداخت (در صورت اعلام)، شرایط کشور و وضعیت اعتبارسنجی است.
+- فرصت‌های محدود به کانادا یا آمریکا در فایل همان وب‌سایت جداگانه علامت‌گذاری می‌شوند و فرصت قابل‌استفاده از ایتالیا معرفی نمی‌شوند.
+- درآمد، حجم کار یا پذیرش تضمین نمی‌شود.
+- محل اقامت و هویت باید واقعی اعلام شوند؛ از پنهان‌کردن موقعیت با VPN یا استفاده از هویت دیگران خودداری شود.
+- اطلاعات حساس مانند مدارک هویتی، کد مالیاتی و اطلاعات بانکی در مخزن ذخیره نشود.
 
-## Requested platform list
-The user's requested platforms are included: Mindrift, Outlier, Alignerr, Clickworker, Appen Experts/CrowdGen. Fiverr and Freelancer are intentionally excluded.
+## فایل‌ها
+- [نمایهٔ فرصت‌ها](OPPORTUNITIES.md) — فهرست فایل‌های مستقل هر وب‌سایت.
+- [فهرست پلتفرم‌ها](PLATFORMS.md)
+- [منابع و روش اعتبارسنجی](SOURCES.md)
+- [قالب پیگیری درخواست‌ها](APPLICATION_TRACKER.csv)
+- `reports/` — گزارش‌های تاریخ‌دار.
 
-## Current structure
-- `OPPORTUNITIES.md`: initial verified leads and country distinctions.
-- `PLATFORMS.md`: platform register and direct links.
-- `SOURCES.md`: primary-source evidence and verification notes.
-- `APPLICATION_TRACKER.csv`: lightweight application tracking template.
-- `reports/`: dated scan reports.
-- `.github/workflows/`: optional automation workflow configuration.
+## برچسب‌ها
+- **OPEN-VERIFIED:** آگهی مشخص و شرایط کشور در منبع معتبر تأیید شده است.
+- **PLATFORM-OPEN:** امکان ثبت‌نام/فعالیت عمومی؛ کار تضمین‌شده نیست.
+- **CHECK-AT-SIGNUP:** پذیرش کشور یا روش پرداخت باید در ثبت‌نام بررسی شود.
+- **COUNTRY-RESTRICTED:** آگهی محدود به کشور دیگری است.
+- **CHECK-OPEN-STATUS:** آگهی پیدا شده، اما بازبودن درخواست باید دوباره تأیید شود.
+- **LEAD-BOARD:** سرنخ اولیه؛ تأیید کارفرمای اصلی لازم است.
 
-## Status labels
-- **OPEN-VERIFIED**: official page currently shows an open role/project and country eligibility.
-- **PLATFORM-OPEN**: platform accepts contributors from the country, but tasks are not guaranteed.
-- **COUNTRY-RESTRICTED**: role is limited to another country; do not present as eligible for Italy.
-- **CHECK-AT-SIGNUP**: country/payment availability must be confirmed in the live signup flow.
-- **CLOSED/STALE**: no longer accepting applications or listing appears stale.
-- **UNVERIFIED**: not enough reliable primary-source evidence yet.
+## روند پایش
+کاربر هر پنج ساعت در همین گفت‌وگو یادآوری می‌کند. در هر یادآوری، فرصت‌های جدید و تغییر وضعیت فرصت‌های قبلی جست‌وجو می‌شوند؛ سپس فایل همان وب‌سایت و گزارش تاریخ‌دار در مخزن به‌روزرسانی خواهد شد. زمان‌بندی خودکار فعال نشده است.
 
-## Target
-Build a diversified portfolio of 3–5 legitimate platforms and one or two direct part-time contracts. A realistic target is supplemental income, not guaranteed monthly wages.
+Fiverr و Freelancer بنا به درخواست کاربر از فهرست حذف شده‌اند.
