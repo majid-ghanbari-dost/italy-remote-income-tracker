@@ -47,49 +47,8 @@
 
 اگر هر پروژه پذیرفته شد، ساعت‌های انجام آن باید از سقف ۲۰ ساعت هفتگی کم شود؛ برنامهٔ جست‌وجو در همان هفته کاهش می‌یابد.
 
-## نکات رزومه برای سه فرصت
-- **OpenTrain:** عنوان «Persian–English Audio Contributor»؛ فارسی زبان مادری، انگلیسی روان، میکروفون/محیط آرام و توانایی اجرای دستورها. تجربهٔ ضبط صدا فقط اگر واقعی است ذکر شود. لهجهٔ فارسی‌تأثیر انگلیسی فقط در صورت صحت.
-- **HirexLabs:** عنوان «Physics Graduate | AI Evaluation | Programming»؛ مدرک فیزیک، پروژه‌های علمی/تحلیلی، زبان‌های برنامه‌نویسی واقعی، ابزارهای AI مورد استفاده و نمونهٔ ارزیابی خروجی AI. تجربهٔ حرفه‌ای جعل نشود.
-- **Dals:** عنوان «Farsi–English Bilingual | Remote Interpreter Candidate»؛ فارسی و انگلیسی، شنیدن فعال، دقت، محرمانگی، ارتباط میان‌فرهنگی، هدست و محیط آرام. سابقهٔ تفسیر فقط در صورت وجود درج شود.
-
-## متن درخواست انگلیسی
-### OpenTrain
-Subject: Application — Bilingual Audio Contributor (Persian/English)
-
-Hello,
-
-I am a native Persian speaker and fluent in English, currently based in Italy. I can follow written instructions independently and record a short script using a suitable microphone in a quiet environment. [If accurate: My spoken English has a natural Persian influence.]
-
-I am available to complete the short audio task promptly. Could you please confirm that the $50 task is still open and that the funded milestone will be visible in my OpenTrain account before I begin?
-
-Best regards,
-[Full Name]
-
-### HirexLabs
-Subject: Application — AI Trainer (Physical Sciences)
-
-Hello HirexLabs Team,
-
-I hold a Bachelor's degree in Physics and have practical experience with programming and AI tools. I am interested in evaluating AI-generated scientific work, identifying errors in reasoning, and providing clear, structured feedback in English.
-
-I am currently based in Italy and can commit to 10 hours per week, within my permitted working limits. I would be happy to complete a role-specific assessment and provide a short sample of my physics, programming, and AI-related work.
-
-Could you please confirm the next screening steps, the contracting entity, and the available payout method for contractors based in Italy?
-
-Best regards,
-[Full Name]
-
-### Dals
-Subject: Application — Remote Farsi (Persian) Interpreter
-
-Hello Dals Recruitment Team,
-
-I am a native Farsi speaker and fluent in English, currently residing in Italy. I have strong listening and communication skills and can support clear, accurate, and culturally sensitive communication between Farsi and English speakers.
-
-I am interested in your remote freelance interpreter opportunity and can work flexible hours within my legal work authorization in Italy. Please let me know whether applications from Italy are currently open, and share the rate, payment schedule, onboarding process, and any language assessment requirements.
-
-Best regards,
-[Full Name]
+## رزومه و متن درخواست
+برای حفظ حریم خصوصی، نکات رزومه و متن‌های درخواستِ متناسب با متقاضی در این ریپوی عمومی ذخیره نشده‌اند و در گفت‌وگوی خصوصی ارائه می‌شوند.
 
 ## هشدارهای ایمنی و حقوقی
 - هیچ هزینهٔ ثبت‌نام، دوره، فعال‌سازی، تجهیزات اجباری یا آزادسازی وجه پرداخت نشود.
