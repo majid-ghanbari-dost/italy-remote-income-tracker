@@ -29,3 +29,13 @@
 - روش پرداخت و کارمزد: https://www.opentrain.ai/docs/trainers/payments-payouts/
 - مقابله با کلاهبرداری: https://www.opentrain.ai/docs/trainers/faq/is-it-really-opentrain/
 - وب‌سایت: https://www.opentrain.ai/
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+آگهی Bilingual Audio Contributor (Persian/English) همچنان در صفحهٔ رسمی موجود است: https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/
+- $50 برای هر مشارکت کامل؛ Contract؛ ساعت کار در صفحه اعلام نشده؛ منتشرشده ۹ نوامبر ۲۰۲۶.
+- ایتالیا در فهرست ۹۵ کشور قابل درخواست است.
+- فارسی و انگلیسی، توانایی پیروی از دستور انگلیسی، گوشی/رایانه و میکروفون؛ سابقهٔ ضبط صدا مزیت است نه الزام.
+- ایتالیا در فهرست رسمی پرداخت است؛ پرداخت به حساب بانکی محلی هم‌نام از طریق Stripe و از داخل Settings → Payouts. OpenTrain از دستمزد trainer کمیسیون نمی‌گیرد؛ هزینهٔ بانک/تبدیل ممکن است.
+- فقط پس از دیدن milestone با وضعیت Active & Funded کار شروع شود. OpenTrain هرگز پول/کریپتو/گیفت‌کارت/رمز نمی‌خواهد و کار را به تلگرام/واتساپ منتقل نمی‌کند.
+- مدت انجام task در صفحهٔ فعلی نامشخص است؛ $50/task را نرخ ساعتی یا درآمد مستمر فرض نکنید.
+منابع: https://www.opentrain.ai/docs/payments/payout-country-availability/ | https://www.opentrain.ai/docs/trainers/payments-payouts/ | https://www.opentrain.ai/docs/trainers/faq/is-it-really-opentrain/
