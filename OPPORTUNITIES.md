@@ -19,3 +19,8 @@
 **LinkedIn:** از این پس منبع دائمی جست‌وجو و کشف آگهی است؛ آگهی‌ها علاوه بر پروندهٔ LinkedIn، در فایل کارفرما/پلتفرم اصلی نیز ثبت می‌شوند.
 
 **یادآوری:** پلتفرم باز به معنی آگهی فعال یا درآمد تضمین‌شده نیست. وضعیت، کشور، پرداخت و محدودیت هر موقعیت در فایل مستقل همان وب‌سایت درج شده است. سقف زمان همهٔ فعالیت‌ها ۲۰ ساعت در هفته و ۱٬۰۴۰ ساعت در سال است.
+
+## پایش کامل ۲۷ دسامبر ۲۰۲۶
+- [گزارش کامل پایش ۲۷ دسامبر ۲۰۲۶](reports/2026-12-27-scan-fa.md)
+- [YO AI Labs — Persian Team Lead](opportunities/yo-ai-labs.md) — سرنخ رسمی جهانی؛ ۱۵+ ساعت/هفته، تا ۲۵ دلار/ساعت، اما شرط ۳+ سال سابقهٔ حرفه‌ای فارسی/QA و مدرک مرتبط دارد؛ فعلاً مشروط.
+- پرونده‌های به‌روزشده: [A](opportunities/A.md)، [LinkedIn](opportunities/linkedin.md)، [OneForma](opportunities/oneforma.md)، [OpenTrain AI](opportunities/opentrain-ai.md)، [HirexLabs](opportunities/hirexlabs.md).
