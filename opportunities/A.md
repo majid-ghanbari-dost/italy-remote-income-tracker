@@ -80,3 +80,26 @@
 - سقف ۲۰ ساعت در هفته شامل آموزش، آزمون، onboarding، جست‌وجو و کار واقعی است.
 - هیچ آگهی تمام‌وقت یا تعهد بالاتر از ۲۰ ساعت به‌عنوان گزینهٔ فعال توصیه نمی‌شود.
 - تابعیت/احراز هویت و شرایط مالیاتی ایتالیا باید پیش از شروع هر قرارداد به‌صورت فردی تأیید شود.
+
+## به‌روزرسانی پایش — ۲۷ دسامبر ۲۰۲۶
+
+### سرنخ‌های تازه با تناسب قابل بررسی (نه همه تأییدشده برای اقدام)
+
+- **Alignerr — AI Chatbot Tester:** [آگهی رسمی Alignerr](https://www.alignerr.com/it/jobs/eacc6590-2efc-4bbd-b656-341b06946d76) و [آگهی LinkedIn ایتالیا](https://it.linkedin.com/jobs/view/ai-chatbot-tester-at-alignerr-4500221287). قرارداد ساعتی ریموت؛ بازهٔ تبلیغی ۴۰–۱۲۰ دلار/ساعت؛ تعهد درج‌شده ۱۰ تا ۴۰ ساعت در هفته و ساعت منعطف. برای رعایت سقف، فقط اگر کارفرما کتبی بپذیرد که تعهد واقعی روی ۱۰–۲۰ ساعت محدود شود. انگلیسی نوشتاری خوب؛ تجربهٔ AI/فنی الزامی نیست. ایتالیا در آگهی LinkedIn به‌عنوان محل ثبت شده، اما پذیرش فردی/روش پرداخت و ظرفیت پروژه باید در ثبت‌نام تأیید شود. وضعیت: **CONDITIONAL / CHECK-AT-SIGNUP**. ۱۱۲ متقاضی در کارت LinkedIn نمایش داده شده بود.
+
+- **OpenTrain AI — Data Entry and Image Recognition Specialist:** [آگهی مستقیم](https://www.opentrain.ai/jobs/data-entry-and-image-recognition-specialist--cmxvlest3000008l2q9zq8o2g/). ایتالیا صریحاً در فهرست مجاز؛ Remote، قرارداد، کمتر از ۲۰ ساعت در هفته؛ ۵ تا ۶ دلار/ساعت (خلاصهٔ صفحه ۵٫۴۱ دلار)؛ مبتدی، انگلیسی پایه و مهارت کامپیوتر کافی. انتشار ۲۰ دسامبر ۲۰۲۶. روش/چرخهٔ پرداخت و حجم تسک در صفحهٔ بازشده مشخص نبود؛ پیش از شروع قرارداد و milestone را بررسی کنید. **قابل پیگیری به‌عنوان گزینهٔ پشتیبان کم‌درآمد، نه گزینهٔ اصلی هدف ۳۰۰ دلار.**
+
+- **OpenTrain AI — SWE-Bench Task Engineer and Trainer (English):** [آگهی مستقیم](https://www.opentrain.ai/jobs/swe-bench-task-engineer-and-evaluator--cmxzz46jb001907i7jf161fno/). Remote Worldwide؛ قرارداد ۴ تا ۸ هفته؛ ۲۰ ساعت در هفته دقیقاً؛ ۲۰ دلار/ساعت؛ انتشار ۲۳ دسامبر ۲۰۲۶؛ انگلیسی حرفه‌ای، Python پیشرفته، تجربهٔ حرفه‌ای توسعهٔ نرم‌افزار production، Git/GitHub، تست خودکار و CI و مدرک CS/Software Engineering یا رشتهٔ فنی مرتبط لازم است. پرداخت/کارفرمای نهایی باید در فرم شرکت روشن شود. از نظر زمان دقیقاً سقف را پر می‌کند و هیچ زمان دیگری باقی نمی‌گذارد؛ به‌علت شرط Python/production و مدرک، **مشروط و اولویت پایین تا تأیید صلاحیت**.
+
+- **HirexLabs — Bilingual Audio Contributor (Persian/English):** صفحهٔ رسمی در جست‌وجوی امروز همچنان OPEN و ایتالیا در فهرست مجاز بود؛ ۳۰ دلار/ساعت، حداقل ۱۰ ساعت/هفته، Remote/Contract. تجربهٔ حرفه‌ای در کار صوتی دوزبانه شرط است؛ روش پرداخت نامشخص. فقط در صورت داشتن این تجربه قابل اقدام است. [جزئیات HirexLabs](hirexlabs.md)
+
+- **Kalpa — Software Engineer – Data & Annotation Tools – P.IVA:** [LinkedIn](https://www.linkedin.com/jobs/view/4503101142/). قرارداد غیرتمام‌وقت، Lombardia و امکان Remote؛ ۵ روز قبل منتشر شده؛ نرخ/ساعات نامشخص. ۴ سال توسعه، Python، C++/Qt، SQL، REST/JSON و ابزارهای annotation می‌خواهد. C++/Qt و ۴ سال تجربه هنوز از پروفایل موجود اثبات نشده؛ **مشروط**.
+
+- **OpenTrain AI — Materials Science Expert:** [آگهی](https://www.opentrain.ai/jobs/materials-science-expert--cmy3x4xzo000108jto24gpl0t/). ایتالیا مجاز، حدود ۱۵ ساعت/هفته، ۴۵ دلار/task، اما مدرک MS/PhD در Materials Science/Metallurgy و تجربهٔ شخصی شبیه‌سازی LAMMPS/Quantum ESPRESSO/pymatgen/FEniCSx لازم است؛ کارشناسی فیزیک به‌تنهایی کافی نیست. **غیرقابل اقدام با اطلاعات فعلی.**
+
+- **YO AI Labs — Persian Team Lead:** [آگهی رسمی](https://yoailabs.com/roles/persian-team-lead/). Global remote، ۱۵+ ساعت/هفته، تا ۲۵ دلار/ساعت، پرداخت هفتگی Stripe/Wise؛ اما ۳+ سال تجربهٔ حرفه‌ای نوشتن/ویرایش/ترجمه/Localization QA/AI training فارسی و مدرک مرتبط زبانی/حوزهٔ مربوط می‌خواهد. برای پروفایل فعلی تناسب اثبات نشده؛ **مشروط/فعلاً خارج از A فعال**. جزئیات در [پروندهٔ YO AI Labs](yo-ai-labs.md).
+
+### اصلاح رتبه‌بندی
+- OpenTrain Persian/English Audio همچنان از A فعال خارج است: صفحه فهرست ایتالیا را دارد ولی پیام «not open in your country» هم نمایش داده؛ وضعیت حساب متناقض است.
+- فرصت‌های ۲۰ ساعت دقیق (SWE-Bench) نباید با پروژهٔ دیگری جمع شوند؛ مجموع هفتگی با آموزش/آزمون هم نباید از ۲۰ ساعت عبور کند.
+- فرصت‌های Alignerr با بازهٔ ۱۰–۴۰ ساعت تا وقتی امکان محدودکردن قرارداد به حداکثر ۲۰ ساعت کتبی تأیید نشود، صرفاً مشروط‌اند.
