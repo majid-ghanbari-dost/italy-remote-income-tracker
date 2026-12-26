@@ -43,3 +43,22 @@
 ## منبع افزوده‌شده — LinkedIn
 - LinkedIn Jobs: https://www.linkedin.com/jobs/ — منبع کشف آگهی و استخدام‌کننده؛ از ۲۶ دسامبر ۲۰۲۶ به‌صورت دائمی پایش می‌شود. هیچ آگهی‌ای صرفاً به‌دلیل حضور در LinkedIn تأییدشده محسوب نمی‌شود؛ لینک رسمی کارفرما، محل مجاز ایتالیا، تاریخ/وضعیت، زبان، ساعات، پرداخت و شرایط احراز باید جداگانه بررسی شوند.
 - پروندهٔ مستقل: [opportunities/linkedin.md](opportunities/linkedin.md). در این تغییر ساختاری، جست‌وجوی تازهٔ آگهی اجرا نشده و فرصت جدیدی تأیید نشده است.
+
+
+## منابع افزوده‌شده و بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+| موضوع | منبع | نکتهٔ تأییدشده |
+|---|---|---|
+| LinkedIn Pro Integrate AI Trainer Mathematics & Statistics | https://it.linkedin.com/jobs/view/ai-trainer-mathematics-statistics-at-pro-integrate-4506153410 | Italy / Global remote؛ contractor؛ ۱۵+ ساعت در هفته؛ ۶۰–۱۲۰ دلار معادل ساعتی برای task پذیرفته‌شده؛ سابقهٔ paid AI training، Python و تخصص ریاضی لازم. |
+| LinkedIn Kalpa Software Engineer Data & Annotation Tools | https://it.linkedin.com/jobs/view/software-engineer-%E2%80%93-data-annotation-tools-p-iva-at-kalpa-4503101142 | Lombardia؛ قرارداد P.IVA؛ امکان Remote؛ ۴ سال تجربه، Python، C++/Qt، SQL، REST/JSON و پردازش ویدئو؛ نرخ/ساعت نامشخص. |
+| LinkedIn RemoExperts Data Annotation Rome | https://it.linkedin.com/jobs/view/remote-data-annotation-jobs-in-rome-at-remoexperts-4446725084 | ۳۰–۵۰ دلار/ساعت تبلیغی، اما Full-time و ۲۰۰+ متقاضی؛ ابهام در کارفرمای نهایی/متن Rex.zone؛ برای سقف ۲۰ ساعت حذف. |
+| LinkedIn Unitec AI Image Labeler | https://it.linkedin.com/jobs/view/etichettatore-di-immagini-per-ai-at-unitec-spa-4498816456 | Lugo؛ Full-time؛ remote تأیید نشده؛ نرخ نامشخص. |
+| LinkedIn Persian Team Lead SME Careers | https://www.linkedin.com/jobs/view/persian-team-lead-at-sme-careers-4500018114 | UK؛ نیازمند ۳+ سال تجربهٔ حرفه‌ای فارسی/QA؛ ایتالیا تأیید نشده. |
+| LinkedIn Silkroute AI Response Evaluator | https://www.linkedin.com/jobs/view/ai-response-evaluator-at-silkroute-ai-4504917161 | Austin, Texas؛ Full-time؛ غیرقابل اقدام از ایتالیا. |
+| LinkedIn Tonguepoint Farsi Interpreter | https://www.linkedin.com/jobs/view/english-french-to-farsi-freelance-remote-interpreter-work-from-home-at-tonguepoint-4489058973 | نیازمند فارسی+انگلیسی+فرانسوی؛ برای پروفایل بدون فرانسوی نامتناسب. |
+| TELUS Persian Localized Content Specialist | https://jobs.telusdigital.com/jobs/18596684-localized-content-specialist-with-persian | کشور Ireland، Ballina؛ Full-time و Combined؛ از ایتالیا قابل اقدام نیست. |
+| Welo Data Farsi AI Trainers Network | https://jobs.lever.co/weloglobal/bf6b00c0-7ed5-45f6-ac16-be9bf9657eb4 | متن کامل رسمی شرط Based in Turkey؛ نه Italy؛ network application و نه active opening. |
+| Dals Careers | https://dals.co.uk/en/about-us/careers/ | صفحه عمومی استخدام؛ آگهی Farsi فعال قابل تأیید نبود؛ LinkedIn قدیمی 404. |
+| HirexLabs Physicist Expert | https://www.hirexlabs.com/jobs/physicist-expert/ | صفحهٔ رسمی اکنون CLOSED؛ از فهرست فعال خارج شد. |
+| OpenTrain Persian/English Audio | https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/ | $50/task؛ Italy در فهرست کشورها، اما همان صفحه پیام not open in your country هم دارد؛ وضعیت نیازمند تأیید داخل حساب. |
+
+پروندهٔ مستقل LinkedIn: [opportunities/linkedin.md](opportunities/linkedin.md). در این نوبت جست‌وجوی زندهٔ عمومی انجام شد؛ حساب شخصی هنوز به مرورگر متصل نیست و پروفایل عمومی در fetch با ضدربات 999 روبه‌رو شد.
