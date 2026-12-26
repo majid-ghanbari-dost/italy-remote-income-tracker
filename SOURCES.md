@@ -62,3 +62,6 @@
 | OpenTrain Persian/English Audio | https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/ | $50/task؛ Italy در فهرست کشورها، اما همان صفحه پیام not open in your country هم دارد؛ وضعیت نیازمند تأیید داخل حساب. |
 
 پروندهٔ مستقل LinkedIn: [opportunities/linkedin.md](opportunities/linkedin.md). در این نوبت جست‌وجوی زندهٔ عمومی انجام شد؛ حساب شخصی هنوز به مرورگر متصل نیست و پروفایل عمومی در fetch با ضدربات 999 روبه‌رو شد.
+
+
+| Lynda / Persian Audio AI Trainer (Accel Job Board) | https://jobs.accel.com/companies/lynda-2/jobs/101768835-project-consultant-multilingual-audio-ai-trainer-arabic-egyptian-arabic-saudi-arabic-persian-hebrew-20-hour | فارسی در زبان‌های موردنیاز؛ EMEA، Remote، part-time/contract؛ ۲۰ دلار/ساعت تخمینی و پرداخت پروژه‌ای؛ لینک Apply به LinkedIn 404 و پذیرش ایتالیا نامشخص. |
