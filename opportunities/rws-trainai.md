@@ -15,3 +15,6 @@ https://builtin.com/job/general-ai-data-annotator-italian-united-states/11595950
 
 ## لینک
 - TrainAI: https://www.rws.com/artificial-intelligence/train-ai/
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+در جست‌وجوی تازه آگهی فارسی یا پروژهٔ مشخص با پذیرش صریح ایتالیا و پرداخت قابل‌تأیید از منبع رسمی پیدا نشد. عضویت در شبکهٔ TrainAI به معنی پروژه یا درآمد تضمین‌شده نیست؛ کشور، زبان، آزمون و روش پرداخت باید در هر دعوت بررسی شود.
