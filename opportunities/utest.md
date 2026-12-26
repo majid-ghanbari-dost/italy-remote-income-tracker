@@ -20,3 +20,8 @@ uTest پروژه‌محور است؛ هر چرخه می‌تواند کشور، 
 - روش‌های پرداخت: https://support.utest.com/csp/csp/csp?id=kb_article_view&sysparm_article=KB0010036
 - کشورهای پشتیبانی‌شده برای انتقال بانکی: https://support.utest.com/csp?id=kb_article_view&sysparm_article=KB0010884
 - انواع کار و درآمد: https://support.utest.com/csp/csp/csp?id=kb_article_view&sysparm_article=KB0010032
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+پروژهٔ Payment & Booking Flow Testing: https://www.utest.com/projects/payment-flow-multiple-countries — شروع ۲۹ دسامبر؛ ایتالیا در فهرست؛ کمتر از ۳۰ دقیقه؛ داشتن کارت اعتباری premium واجد شرایط صادرشده در ایتالیا لازم است؛ پرداخت و دعوت نهایی در صفحهٔ قابل‌مشاهده مشخص نیست.
+دو پروژهٔ Subtitle QA/Annotation برای ایتالیا نیز دیده شد، اما زبان مادری ایتالیایی/اسپانیایی اروپایی/فرانسوی فرانسه و حدود ۲۵ یا ۳۰ ساعت در هفتهٔ فعال لازم دارند؛ با پروفایل فارسی‌زبان و سقف ۲۰ ساعت ناسازگارند و باید حذف شوند.
+منابع: https://www.utest.com/projects/Subtitles-LQA-Tier3 | https://www.utest.com/projects/Subtitles-Annotators-Tier3
