@@ -73,6 +73,8 @@
 - **Silkroute AI — AI Response Evaluator:** [آگهی LinkedIn](https://www.linkedin.com/jobs/view/ai-response-evaluator-at-silkroute-ai-4504917161)؛ Austin, Texas و تمام‌وقت؛ غیرقابل اقدام.
 - **Mindrift POV Video:** پروژهٔ تازهٔ مشاهده‌شده اسپانیایی‌زبان و نامتناسب با زبان‌های متقاضی بود؛ منبع اصلی در این نوبت قابل استخراج نبود. [پرونده](mindrift.md)
 
+- **Lynda — Multilingual Audio AI Trainer (Persian):** [صفحهٔ Accel Job Board](https://jobs.accel.com/companies/lynda-2/jobs/101768835-project-consultant-multilingual-audio-ai-trainer-arabic-egyptian-arabic-saudi-arabic-persian-hebrew-20-hour)؛ EMEA، Remote، پاره‌وقت/پروژه‌ای، ۲۰ دلار/ساعت تخمینی؛ فارسی پذیرفته می‌شود و تجربهٔ قبلی الزامی نیست، اما Apply به LinkedIn ID 4494978201 می‌رود که اکنون 404 است. پذیرش ایتالیا و مسیر درخواست زنده تأیید نشده؛ فقط سرنخ تحقیقاتی. [پرونده](lynda.md)
+
 ## محدودیت و تصمیم
 - جست‌وجوی عمومی LinkedIn انجام شد، اما حساب شخصی هنوز به مرورگر متصل نیست؛ نتایج شخصی‌سازی‌شده قابل مشاهده نبود.
 - سقف ۲۰ ساعت در هفته شامل آموزش، آزمون، onboarding، جست‌وجو و کار واقعی است.
