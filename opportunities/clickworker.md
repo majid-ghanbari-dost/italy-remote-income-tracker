@@ -12,3 +12,7 @@
 ## لینک‌ها
 - ثبت‌نام: https://www.clickworker.com/
 - راهنمای کشورها: https://support-workplace.clickworker.com/support/solutions/articles/80000671469-is-it-possible-to-work-from-many-countries-all-over-the-world-
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+راهنمای رسمی Clickworker (به‌روزرسانی ۱۳ مارس ۲۰۲۶) می‌گوید ثبت‌نام کشورها ممکن است موقتاً بسته شود و روش پرداخت باید پیش از شروع در Payment details بررسی شود. روش‌های ممکن شامل PayPal، Payoneer، SEPA، AirTM، eWallet و ACH است؛ انتقال بانکی مستقیم برای کشورهای SEPA فراهم است. ایتالیا عضو SEPA است، اما فعال بودن ثبت‌نام و روش پرداخت حساب فرد باید عملاً تأیید شود. درآمد/تسک ثابت نیست.
+منبع: https://support-workplace.clickworker.com/support/solutions/articles/80000671469
