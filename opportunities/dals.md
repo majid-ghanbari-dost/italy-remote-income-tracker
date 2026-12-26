@@ -21,3 +21,7 @@
 - فرم ثبت‌نام مفسر: https://app.dals.co.uk/linguist/signup
 - آگهی مشاهده‌شده در LinkedIn: https://www.linkedin.com/jobs/view/remote-interpreter-farsi-persian-language-at-dals-4464332351
 - منبع رسمی شرکت: https://www.dals.co.uk/
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+لینک آگهی LinkedIn در این نوبت از طریق مرورگر بازیابی نشد؛ بنابراین بازبودن آگهی و ظرفیت استخدام تأیید مجدد نشد. فرم رسمی ثبت‌نام مفسر همچنان مسیر اقدام قبلی است، اما نرخ، پرداخت، ساعات تضمینی و پذیرش فردی نامشخص می‌ماند. وضعیت «مشروط/نامشخص» باشد، نه تأییدشده.
+درگاه رسمی: https://app.dals.co.uk/linguist/signup
