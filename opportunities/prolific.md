@@ -16,3 +16,7 @@
 - ثبت‌نام و شرایط کشور: https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific
 - احراز هویت و مدارک: https://participant-help.prolific.com/en/articles/445010-verifying-your-identity-faq
 - برداشت وجه: https://participant-help.prolific.com/en/articles/445062-how-do-i-cash-out-on-prolific
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+راهنمای رسمی به‌روزشدهٔ Prolific ایتالیا را در کشورهای پشتیبانی‌شده قرار می‌دهد و صریحاً می‌گوید ملاک، محل فعلی زندگی است نه تابعیت. سن بالای ۱۸ سال و حساب تأییدشده لازم است. مطالعات و درآمد وابسته به تقاضای پژوهشگران است؛ شغل یا درآمد ماهانهٔ ثابت نیست.
+منبع: https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific
