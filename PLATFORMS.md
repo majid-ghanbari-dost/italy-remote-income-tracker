@@ -3,14 +3,14 @@
 
 | وب‌سایت | نتیجهٔ تازه | فایل تفصیلی |
 |---|---|---|
-| HirexLabs | نقش‌های Remote برای ایتالیا: Software/AI/IT Generalist ($80/h)، AI Trainer Physical Sciences ($60–120/h)، Physicist Expert ($95/h)، Physicist Talent Network ($60–80/h). تجربهٔ حرفه‌ای لازم؛ روش پرداخت باید قراردادی روشن شود. | [فایل](opportunities/hirexlabs.md) |
+| HirexLabs | Software/AI/IT Generalist ($80/h) و AI Trainer Physical Sciences ($60–120/h) برای ایتالیا باز؛ Physicist Talent Network ($60–80/h) فقط شبکه و بدون تضمین پروژه؛ Physicist Expert اکنون CLOSED. Audio Contributor ($30/h) شرط تجربهٔ حرفه‌ای صوت دارد. | [فایل](opportunities/hirexlabs.md) |
 | Outlier | آگهی Farsi Freelance Writer؛ ایتالیا در فهرست همین آگهی؛ میانگین تبلیغی $30/h برای کار اصلی؛ تجربهٔ نوشتن فارسی مهم. | [فایل](opportunities/outlier.md) |
-| OpenTrain AI | Persian/English Audio Contributor؛ $50/task؛ ایتالیا در فهرست کار و پرداخت Stripe؛ ساعت نامشخص و تک‌تسکی. | [فایل](opportunities/opentrain-ai.md) |
+| OpenTrain AI | Persian/English Audio؛ $50/task و ایتالیا در فهرست کشورها، اما صفحه هم‌زمان پیام not open in your country نشان می‌دهد؛ وضعیت متناقض و نیازمند تأیید حساب. | [فایل](opportunities/opentrain-ai.md) |
 | Upwork | دو پروژهٔ فارسی Worldwide؛ یکی $30 ثابت، دیگری $5–15/h؛ رقابت بالا. | [فایل](opportunities/upwork.md) |
 | VoiceLine LS | فرم Farsi Interpreter جهانی؛ پرداخت توافقی و حجم کار تضمین‌نشده. | [فایل](opportunities/voiceline-ls.md) |
-| Dals | آگهی قبلی EU ایتالیا را نام می‌برد؛ لینک LinkedIn این نوبت بازیابی نشد؛ وضعیت مشروط. | [فایل](opportunities/dals.md) |
+| Dals | آگهی قدیمی EU ایتالیا را نام می‌برد، اما لینک LinkedIn اکنون 404 است؛ صفحهٔ Careers عمومی و وضعیت آگهی/نرخ نامشخص. | [فایل](opportunities/dals.md) |
 | Prolific | ایتالیا رسماً پشتیبانی؛ معیار محل اقامت فعلی؛ PayPal و درآمد نامنظم. | [فایل](opportunities/prolific.md) |
-| Welo Data | شبکهٔ AI Trainers فارسی در Remote Europe/Worldwide؛ فرم کشور تولد/محل زندگی/مجوز کار؛ نه آگهی فعال مشخص. | [فایل](opportunities/welo-data.md) |
+| Welo Data | متن کامل آگهی رسمی Farsi شرط Based in Turkey دارد؛ برای ایتالیا تأیید نشده و شبکهٔ استعداد است، نه آگهی فعال. | [فایل](opportunities/welo-data.md) |
 | AsiaLocalize | شبکهٔ فریلنسر ۱۲۰+ زبان؛ آگهی Farsi Interpreter در سایت واسطه، نرخ/پرداخت نامشخص. | [فایل](opportunities/asialocalize.md) |
 | uTest | پروژهٔ کوتاه payment flow برای ایتالیا با شرط کارت اعتباری premium؛ پروژه‌های subtitle با ۲۵–۳۰ ساعت و زبان ایتالیایی/فرانسوی/اسپانیایی حذف شدند. | [فایل](opportunities/utest.md) |
 | Clickworker | ثبت‌نام کشورها متغیر؛ SEPA برای کشورهای عضو؛ روش پرداخت باید در حساب تأیید شود. | [فایل](opportunities/clickworker.md) |
@@ -25,3 +25,11 @@
 **محدودیت زمانی:** حداکثر ۲۰ ساعت در هفته و ۱٬۰۴۰ ساعت در سال؛ پروژه‌های نیازمند ۲۵/۳۰ ساعت هفتگی حذف شده‌اند.
 
 | LinkedIn | منبع دائمی جست‌وجوی آگهی‌های Remote/Part-time/Contract؛ هر آگهی باید در سایت رسمی کارفرما اعتبارسنجی شود. | [فایل](opportunities/linkedin.md) |
+
+
+## نتایج تکمیلی — ۲۶ دسامبر ۲۰۲۶
+- **LinkedIn:** جست‌وجوی زندهٔ دوگانه با فیلتر ایتالیا/۷ روز انجام شد؛ آگهی‌های مشروط Pro Integrate و Kalpa و موارد نامنطبق در [پروندهٔ LinkedIn](opportunities/linkedin.md) ثبت شده‌اند. آگهی کاملاً منطبق و تأییدشدهٔ تازه: صفر.
+- **TELUS Digital:** نقش Persian در Ireland و Full-time است؛ برای ایتالیا/۲۰ ساعت مناسب نیست. [پرونده](opportunities/telus-digital.md)
+- **Welo Data:** شرط دقیق آگهی فارسی Turkey است، نه Italy. [پرونده](opportunities/welo-data.md)
+- **Mindrift:** سرنخ تازه فقط Spanish POV video بود؛ فارسی/انگلیسی نیست. [پرونده](opportunities/mindrift.md)
+- **HirexLabs Physicist Expert:** صفحهٔ رسمی اکنون CLOSED است؛ از فهرست فعال حذف شد. [پرونده](opportunities/hirexlabs.md)
