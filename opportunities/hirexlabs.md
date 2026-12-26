@@ -79,3 +79,9 @@ Physicist Expert: https://www.hirexlabs.com/jobs/physicist-expert/ — $95/h، �
 ### اصلاح وضعیت Physicist Expert
 - صفحهٔ https://www.hirexlabs.com/jobs/physicist-expert/ اکنون صریحاً می‌گوید **This role is closed** و درخواست نمی‌پذیرد.
 - نرخ ۹۵ دلار/ساعت و آخرین تأییدهای قبلی دیگر نباید به‌عنوان فرصت باز در A یا گزارش‌های جدید نمایش داده شود.
+
+## بازبینی زنده — ۲۷ دسامبر ۲۰۲۶
+- **Bilingual Audio Contributor (Persian/English):** صفحهٔ رسمی در جست‌وجوی امروز هنوز OPEN بود؛ ایتالیا در فهرست مجاز؛ Remote/Contract؛ ۳۰ دلار/ساعت؛ حداقل ۱۰ ساعت در هفته؛ زمان‌بندی منعطف. شرط کلیدی، تجربهٔ حرفه‌ای واقعی در کار صوتی دوزبانه و انگلیسی نوشتاری ساختاریافته است. روش پرداخت/چرخهٔ انتقال نامشخص. اگر تجربهٔ صوتی حرفه‌ای وجود ندارد، اقدام نکنید.
+- صفحهٔ رسمی نقش: https://www.hirexlabs.com/jobs/bilingual-audio-contributor-persian-english/
+- **Physicist Expert:** وضعیت قبلی CLOSED باقی می‌ماند و در فرصت‌های فعال نیست.
+- نرخ تبلیغی هیچ‌یک تضمین‌کنندهٔ حجم پروژه نیست؛ قبل از شروع باید طرف قرارداد، milestone/روش پرداخت و مالیات ایتالیا روشن شود.
