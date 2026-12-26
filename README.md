@@ -39,3 +39,6 @@ Fiverr و Freelancer بنا به درخواست کاربر از فهرست حذ�
 
 
 **منبع جدید پایش:** LinkedIn از ۲۶ دسامبر ۲۰۲۶ به منابع دائمی جست‌وجو اضافه شد؛ جزئیات اعتبارسنجی در [پروندهٔ مستقل LinkedIn](opportunities/linkedin.md) و هندآف آمده است.
+
+## آخرین پایش — ۲۷ دسامبر ۲۰۲۶
+گزارش کامل جدید: [پایش ۲۷ دسامبر ۲۰۲۶](reports/2026-12-27-scan-fa.md). تغییرات اصلی در [A](opportunities/A.md)، [LinkedIn](opportunities/linkedin.md)، [OneForma](opportunities/oneforma.md)، [OpenTrain AI](opportunities/opentrain-ai.md)، [HirexLabs](opportunities/hirexlabs.md) و [YO AI Labs](opportunities/yo-ai-labs.md) ثبت شده‌اند. سقف کار همچنان حداکثر ۲۰ ساعت در هفته و ۱٬۰۴۰ ساعت در سال است.
