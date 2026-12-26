@@ -52,3 +52,30 @@ https://www.hirexlabs.com/jobs/physicist-talent-network/ — OPEN ROLE؛ منت�
 AI Trainer Physical Sciences: https://www.hirexlabs.com/jobs/ai-trainer-physical-sciences/ — $60–120/h، ایتالیا مجاز، حداقل ۱۰h/week، تجربهٔ Physics + AI Training + Programming؛ آخرین تأیید زنده ۸ دسامبر.
 Physicist Expert: https://www.hirexlabs.com/jobs/physicist-expert/ — $95/h، ایتالیا مجاز، حداقل ۱۰h/week، تجربهٔ حرفه‌ای فیزیک‌دان؛ آخرین تأیید زنده ۲۰ دسامبر.
 نقش‌ها پیمانکار مستقل‌اند؛ روش انتقال پول و قرارداد باید پیش از شروع روشن شود. شرکت اعلام می‌کند درخواست رایگان است و متقاضی هیچ هزینه‌ای نمی‌پردازد. مسئولیت مالیاتی محلی بر عهدهٔ پیمانکار است.
+
+
+## بازبینی زندهٔ تکمیلی — ۲۶ دسامبر ۲۰۲۶
+### Software / AI / IT & Data Generalist — تأیید مجدد
+- آگهی رسمی: https://www.hirexlabs.com/jobs/software-ai-it-and-data-generalist/
+- صفحه OPEN ROLE؛ آخرین تأیید زنده در صفحه: ۲۲ دسامبر ۲۰۲۶.
+- ایتالیا صریحاً در فهرست کشورهای مجاز است؛ قرارداد Remote / پیمانکار مستقل.
+- نرخ تبلیغی: ۸۰ دلار در ساعت؛ حداقل تعهد ۱۰ ساعت در هفته.
+- شرط: تجربهٔ حرفه‌ای در نرم‌افزار/AI/IT و Data و توانایی نوشتن بازخورد انگلیسی؛ نرخ برای کار تأییدشده است و حجم کار/پذیرش تضمین نیست.
+- روش انتقال پول: نامشخص؛ باید پیش از پذیرش قرارداد روشن شود.
+
+### Physicist Talent Network — تأیید صفحه
+- آگهی: https://www.hirexlabs.com/jobs/physicist-talent-network/
+- صفحه OPEN ROLE؛ ایتالیا در فهرست مجاز؛ Remote / Contract.
+- نرخ ۶۰ تا ۸۰ دلار در ساعت؛ حداقل ۱۰ ساعت در هفته.
+- آخرین تأیید زنده‌ای که خود صفحه نشان می‌دهد ۹ دسامبر ۲۰۲۶ است؛ این صفحه talent network است و پروژه/ساعت پرداختی تضمین نمی‌کند.
+- روش پرداخت: نامشخص.
+
+### Bilingual Audio Contributor (Persian/English) — تأیید مجدد
+- آگهی: https://www.hirexlabs.com/jobs/bilingual-audio-contributor-persian-english/
+- صفحه OPEN ROLE؛ ایتالیا در فهرست مجاز؛ ۳۰ دلار در ساعت؛ حداقل ۱۰ ساعت در هفته.
+- شرط صریح: تجربهٔ حرفه‌ای در مشارکت صوتی دوزبانه؛ روش پرداخت نامشخص.
+- اگر متقاضی سابقهٔ حرفه‌ای ضبط/ارزیابی صوت ندارد، این نقش تناسب پایینی دارد.
+
+### اصلاح وضعیت Physicist Expert
+- صفحهٔ https://www.hirexlabs.com/jobs/physicist-expert/ اکنون صریحاً می‌گوید **This role is closed** و درخواست نمی‌پذیرد.
+- نرخ ۹۵ دلار/ساعت و آخرین تأییدهای قبلی دیگر نباید به‌عنوان فرصت باز در A یا گزارش‌های جدید نمایش داده شود.
