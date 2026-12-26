@@ -19,3 +19,7 @@
 ## لینک‌ها
 - صفحهٔ رسمی شبکهٔ مترجمان: https://asialocalize.com/careers/
 - آگهی مشاهده‌شده در سایت واسطه: https://www.careers-page.com/asialocalize/job/L9Y9VW74
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+صفحهٔ رسمی Careers شبکهٔ فریلنسر در بیش از ۱۲۰ زبان را معرفی می‌کند؛ فرم کشور، زبان مادری، تخصص و سابقه می‌پرسد، اما نرخ/پرداخت یا پذیرش مشخص ایتالیا را تضمین نمی‌کند. آگهی Experienced Farsi Interpreter در Careers-Page (واسطه) می‌گوید Remote worldwide، فارسی/انگلیسی و تجربهٔ تفسیر ترجیحی؛ نرخ و پرداخت نامشخص. آن را آگهی قطعی رسمی معرفی نکنید.
+منابع: https://asialocalize.com/careers/ | https://www.careers-page.com/asialocalize/job/L9Y9VW74
