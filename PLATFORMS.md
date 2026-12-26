@@ -33,3 +33,6 @@
 - **Welo Data:** شرط دقیق آگهی فارسی Turkey است، نه Italy. [پرونده](opportunities/welo-data.md)
 - **Mindrift:** سرنخ تازه فقط Spanish POV video بود؛ فارسی/انگلیسی نیست. [پرونده](opportunities/mindrift.md)
 - **HirexLabs Physicist Expert:** صفحهٔ رسمی اکنون CLOSED است؛ از فهرست فعال حذف شد. [پرونده](opportunities/hirexlabs.md)
+
+
+- **Lynda (Accel Job Board):** سرنخ Persian Audio AI Trainer در منطقهٔ EMEA، پاره‌وقت/پروژه‌ای و ۲۰ دلار/ساعت تخمینی؛ Apply به LinkedIn می‌رود اما لینک فعلی 404 است و پذیرش ایتالیا تأیید نشده. [پرونده](opportunities/lynda.md)
