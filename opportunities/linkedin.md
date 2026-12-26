@@ -121,3 +121,42 @@ LinkedIn یک کانال کشف فرصت و انتشار آگهی است، نه 
 - دکمهٔ Apply به LinkedIn job ID 4494978201 می‌رود، اما لینک مستقیم LinkedIn در این نوبت 404 داد. بنابراین این مورد یک سرنخ از Accel Job Board است، نه آگهی زندهٔ LinkedIn قابل درخواست.
 - ایتالیا در EMEA قرار می‌گیرد، اما پذیرش مشخص ایتالیا از سوی استخدام‌کننده تأیید نشده است.
 - **وضعیت: LEAD-BOARD / CHECK-OPEN-STATUS؛ در A فعال قرار نگیرد تا لینک درخواست زنده و پذیرش ایتالیا تأیید شود.** جزئیات در [پروندهٔ Lynda](lynda.md).
+
+## نوبت پایش زنده با حساب متصل — ۲۷ دسامبر ۲۰۲۶
+
+### روش
+- نشست ذخیره‌شدهٔ LinkedIn با موفقیت در TinyFish باز شد؛ جست‌وجوی واردشده با فیلتر Italy و بازهٔ ۳۰ روز انجام شد.
+- صفحهٔ نتایج بیش از ۹۹ مورد و ۳ صفحه نشان داد؛ به‌علت سقف زمان/گام مرورگر، فقط بخشی از کارت‌ها باز و تأیید شد. نتیجه «partial» است، نه پوشش کامل همهٔ نتایج.
+- هیچ Apply، Easy Apply، Save یا Message انجام نشد.
+
+### فرصت‌های قابل بررسی
+#### ۱) Kalpa — Software Engineer – Data & Annotation Tools – P.IVA
+- [آگهی مستقیم LinkedIn](https://www.linkedin.com/jobs/view/4503101142/)
+- Lombardia, Italy؛ Hybrid با امکان انجام کار Remote طبق متن آگهی؛ قرارداد P.IVA/Contract و نه Full-time؛ انتشار حدود ۵ روز قبل.
+- نرخ و ساعات هفتگی: نامشخص.
+- مهارت‌های لازم: حداقل ۴ سال توسعه، Python، C++/Qt، SQL، REST/JSON، داده‌های ویدئو/frame/timestamp، Git/CI و ابزارهای annotation؛ انگلیسی روان، ایتالیایی در متن الزام نشده.
+- **وضعیت:** CONDITIONAL؛ تا اثبات C++/Qt و ۴ سال تجربه و تأیید ساعات/نرخ وارد A فعال نشود.
+
+### نتیجهٔ کارت دیگر
+#### ۲) Do IT Now — JUNIOR ICT SUPPORT SPECIALIST (L. 68/99)
+- [آگهی LinkedIn](https://www.linkedin.com/jobs/view/4499971683/)
+- Collegno/Turin؛ Hybrid، دو روز smart working پس از آموزش؛ قرارداد موقت؛ انتشار حدود یک هفته قبل؛ حقوق ناخالص سالانهٔ درج‌شده ۲۰٬۰۰۰ تا ۲۵٬۰۰۰ یورو.
+- پشتیبانی سطح اول IT؛ انگلیسی حداقل A2؛ در کارت قید L. 68/99 (دستهٔ استخدام حمایتی) وجود دارد. شرایط اختصاصی این قانون باید احراز شود؛ بنابراین برای متقاضی بدون تأیید این شرط، **غیرقابل اقدام/نیازمند احراز ویژه**. ساعت هفتگی و الزام زبان ایتالیایی در کارت روشن نبود.
+
+### آگهی‌های بازبینی‌شده و حذف‌شده
+- Bending Spoons — IT Support Specialist: Full-time و نیازمند زبان محلی؛ [آگهی](https://www.linkedin.com/jobs/view/4505231343/).
+- Softwave — Automation Tester: تمام‌وقت و حضوری رم؛ [آگهی](https://www.linkedin.com/jobs/view/4504911061/).
+- ADENTIS — Test Analyst: تمام‌وقت و متن ایتالیایی؛ [آگهی](https://www.linkedin.com/jobs/view/4504060180/).
+- Zucchetti — Software Tester: تمام‌وقت و ایتالیایی‌محور؛ [آگهی](https://www.linkedin.com/jobs/view/4471997754/).
+- Cybertexex — Quality Control Operator (Amharic/Sinhala): کارت برچسب Part-time داشت، ولی شرح شغل صریحاً Full-time و پنج شیفت در هفته می‌گفت؛ حذف.
+  - [Amharic](https://www.linkedin.com/jobs/view/4501493650/)
+  - [Sinhala](https://www.linkedin.com/jobs/view/4499626108/)
+- Vexynta — Senior Localization QA Tester: نوع استخدام در Apply تمام‌وقت؛ [آگهی](https://www.linkedin.com/jobs/view/4505995961/).
+
+### کارت‌های شناسایی‌شده ولی بازنشده
+به علت محدودیت گام مرورگر، کارت‌های Enginium QA Tester، Abylsen Software Test Engineer، TXT Group Software Test Engineer، Deda Speed IT Junior Tester، Proconsul Functional Tester، Teoresi QA Tester، TAS Junior Tester، Akronos Software Tester، Topnetwork Software Tester، ADENTIS IT Service Support، Alkemy Technical Support، Interlem ERP Support و Iron Systems Desktop Engineer باز نشدند. هیچ‌یک را فرصت تأییدشده حساب نکنید؛ ساعات، زبان، دورکاری و شرط‌های کشور باید جداگانه بررسی شوند.
+
+### نتیجهٔ این نوبت
+- هیچ آگهی فارسی/Farsi، AI trainer، ترجمه، transcription یا interpretation در صفحات بررسی‌شدهٔ حساب‌دار ظاهر نشد.
+- یک آگهی فنی مشروط (Kalpa) و یک آگهی حمایتی با شرط اختصاصی (Do IT Now) پیدا شد.
+- جست‌وجوی حساب‌دار موفق بود، اما مرور کامل نتایج ممکن نشد.
