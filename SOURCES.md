@@ -65,3 +65,21 @@
 
 
 | Lynda / Persian Audio AI Trainer (Accel Job Board) | https://jobs.accel.com/companies/lynda-2/jobs/101768835-project-consultant-multilingual-audio-ai-trainer-arabic-egyptian-arabic-saudi-arabic-persian-hebrew-20-hour | فارسی در زبان‌های موردنیاز؛ EMEA، Remote، part-time/contract؛ ۲۰ دلار/ساعت تخمینی و پرداخت پروژه‌ای؛ لینک Apply به LinkedIn 404 و پذیرش ایتالیا نامشخص. |
+
+## منابع رسمی افزوده‌شده — ۲۷ دسامبر ۲۰۲۶
+| موضوع | منبع | نکتهٔ تأییدشده |
+|---|---|---|
+| Alignerr AI Chatbot Tester | https://www.alignerr.com/it/jobs/eacc6590-2efc-4bbd-b656-341b06946d76 | Remote contract؛ ۱۰–۴۰h/week؛ $40–120/h تبلیغی؛ انگلیسی نوشتاری؛ بدون تجربهٔ AI الزامی؛ ایتالیا در آگهی LinkedIn محل Italy درج شده، پذیرش فردی و سقف <=20h باید تأیید شود. |
+| Alignerr LinkedIn Italy listing | https://it.linkedin.com/jobs/view/ai-chatbot-tester-at-alignerr-4500221287 | ۱۱۲ متقاضی در کارت؛ ۱۰–۴۰h/week؛ ریموت و قرارداد؛ بازهٔ ۴۰–۱۲۰ دلار/ساعت. |
+| OpenTrain Data Entry | https://www.opentrain.ai/jobs/data-entry-and-image-recognition-specialist--cmxvlest3000008l2q9zq8o2g/ | ایتالیا صریحاً در فهرست؛ کمتر از ۲۰h/week؛ $5–6/h؛ Entry level؛ انگلیسی پایه؛ پرداخت/حجم تسک نامشخص؛ ۲۰ دسامبر ۲۰۲۶. |
+| OpenTrain SWE-Bench | https://www.opentrain.ai/jobs/swe-bench-task-engineer-and-evaluator--cmxzz46jb001907i7jf161fno/ | Worldwide remote؛ ۲۰h/week؛ $20/h؛ ۴–۸ هفته؛ Python پیشرفته، production software، Git/GitHub/CI و مدرک CS/Software Engineering یا فنی مرتبط؛ ۲۳ دسامبر. |
+| OpenTrain Materials Science Expert | https://www.opentrain.ai/jobs/materials-science-expert--cmy3x4xzo000108jto24gpl0t/ | Italy مجاز؛ حدود ۱۵h/week؛ $45/task؛ MS/PhD مواد/متالورژی و تجربهٔ شبیه‌سازی لازم؛ ۲۶ دسامبر. |
+| OneForma current projects | https://www.oneforma.com/projects/ | صفحه ۲۹ پروژهٔ باز را نشان می‌دهد؛ ایتالیا در برخی پروژه‌ها هست، اما جفت فارسی/انگلیسی مناسب در پروژه‌های بازشده نبود. |
+| OneForma Delivery SMS | https://www.oneforma.com/projects/delivery-text-messages/ | ایتالیا مجاز؛ $0.20–$2 per accepted SMS؛ ایتالیا به‌صورت Italian-Italy انتخاب می‌شود؛ برای متقاضی بدون ایتالیایی نامتناسب. |
+| OneForma Paragraph Quality Rater | https://www.oneforma.com/projects/paragraph-level-translation-quality-rater/ | Italy مجاز؛ ۲ ساعت در روز؛ پرداخت asset تأییدشده دوبار در ماه؛ جفت فارسی ندارد. |
+| OneForma App Store/Music evaluator | https://www.oneforma.com/projects/app-store-and-music-search-evaluator/ | Italy مجاز؛ انعطاف‌پذیر و پرداخت asset دوبار در ماه؛ نیازمند Apple ID/iOS و زبان/locale؛ زبان Italy باید روشن شود. |
+| YO AI Labs Persian Team Lead | https://yoailabs.com/roles/persian-team-lead/ | Global remote؛ ۱۵+h/week؛ تا $25/h؛ پرداخت هفتگی Stripe/Wise؛ ۳+ سال تجربهٔ حرفه‌ای فارسی و مدرک مرتبط لازم؛ ایتالیا جداگانه نام برده نشده. |
+| HirexLabs Bilingual Audio Contributor | https://www.hirexlabs.com/jobs/bilingual-audio-contributor-persian-english/ | Italy مجاز؛ $30/h؛ حداقل ۱۰h/week؛ تجربهٔ حرفه‌ای صوت دوزبانه شرط؛ روش پرداخت نامشخص. |
+| LinkedIn Kalpa | https://www.linkedin.com/jobs/view/4503101142/ | P.IVA contract؛ Lombardia و امکان Remote؛ ۴ سال تجربه، Python/C++/Qt/SQL/API؛ نرخ/ساعت نامشخص. |
+| LinkedIn Do IT Now | https://www.linkedin.com/jobs/view/4499971683/ | Junior ICT Support، hybrid، ۲۰–۲۵K EUR gross/year؛ شرط استخدام حمایتی L.68/99؛ ساعت/زبان نامشخص. |
+| Meridial network | https://www.meridial.ai/become-an-expert | پیمانکار مستقل؛ نرخ هر پروژه قبل از شروع تأیید می‌شود؛ پرداخت هر دو هفته؛ عضویت در شبکه تضمین پروژه نیست. |
