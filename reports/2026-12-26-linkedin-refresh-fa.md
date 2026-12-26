@@ -68,3 +68,7 @@
 - [A — سوگلی‌ها](../opportunities/A.md)
 - [فهرست پلتفرم‌ها](../PLATFORMS.md)
 - [منابع](../SOURCES.md)
+
+
+## ۶) سرنخ اضافه‌شده: Lynda / Accel Job Board
+[Project Consultant: Multilingual Audio AI Trainer](https://jobs.accel.com/companies/lynda-2/jobs/101768835-project-consultant-multilingual-audio-ai-trainer-arabic-egyptian-arabic-saudi-arabic-persian-hebrew-20-hour) — فارسی در زبان‌های موردنیاز است؛ منطقه EMEA؛ Remote؛ Part-time / Contractor؛ ۲۰ دلار/ساعت تخمینی؛ پرداخت پروژه‌ای و ساعت دقیق نامشخص. تجربهٔ قبلی annotation یا AI training مفید ولی الزامی نیست. با این حال دکمهٔ Apply به LinkedIn job ID 4494978201 می‌رود که در این نوبت 404 داد؛ پذیرش مشخص ایتالیا نیز تأیید نشده است. بنابراین فقط به‌عنوان LEAD-BOARD نگهداری شد و به A فعال افزوده نشد. [پروندهٔ Lynda](../opportunities/lynda.md).
