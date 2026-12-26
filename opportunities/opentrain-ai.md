@@ -39,3 +39,13 @@
 - فقط پس از دیدن milestone با وضعیت Active & Funded کار شروع شود. OpenTrain هرگز پول/کریپتو/گیفت‌کارت/رمز نمی‌خواهد و کار را به تلگرام/واتساپ منتقل نمی‌کند.
 - مدت انجام task در صفحهٔ فعلی نامشخص است؛ $50/task را نرخ ساعتی یا درآمد مستمر فرض نکنید.
 منابع: https://www.opentrain.ai/docs/payments/payout-country-availability/ | https://www.opentrain.ai/docs/trainers/payments-payouts/ | https://www.opentrain.ai/docs/trainers/faq/is-it-really-opentrain/
+
+
+## بازبینی زندهٔ تکمیلی — ۲۶ دسامبر ۲۰۲۶
+صفحهٔ آگهی رسمی https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/ باز شد و این موارد را نشان داد:
+- مبلغ ۵۰ دلار برای هر task؛ قرارداد؛ ساعت هفتگی اعلام نشده؛ تاریخ انتشار ۹ نوامبر ۲۰۲۶.
+- ایتالیا در فهرست کشورهای قابل درخواست درج شده است.
+- اما در انتهای همان صفحه پیام **“This job is not open in your country”** نیز ظاهر شد؛ این پیام با فهرست کشورها تعارض دارد.
+- بنابراین در این نوبت وضعیت واقعی درخواست از نظر کشور/حساب قابل تأیید قطعی نیست؛ ممکن است به وضعیت ورود، تنظیم کشور حساب یا بسته‌شدن ظرفیت مربوط باشد.
+- **وضعیت اصلاح‌شده: CHECK-AT-SIGNUP / COUNTRY-STATUS-CONFLICT؛ از فهرست فرصت‌های فعال قطعی خارج شود تا داخل حساب کاربر امکان درخواست برای Italy تأیید شود.**
+- پیش از هر ضبط، وجود task قابل درخواست و milestone با وضعیت Active & Funded باید در حساب بررسی شود. هیچ هزینه‌ای برای آزادسازی task یا پرداخت نباید داده شود.
