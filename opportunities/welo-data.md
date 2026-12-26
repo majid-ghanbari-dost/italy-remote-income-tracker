@@ -18,3 +18,10 @@
 ## لینک مستقیم
 - فرم رسمی Farsi AI Trainers Network: https://jobs.lever.co/weloglobal/bf6b00c0-7ed5-45f6-ac16-be9bf9657eb4/apply
 - صفحهٔ شرکت: https://www.welocalize.com/
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+فرم رسمی AI Trainers Network - Farsi در Lever قابل مشاهده است: https://jobs.lever.co/weloglobal/bf6b00c0-7ed5-45f6-ac16-be9bf9657eb4/apply
+- AI Service General Application / Freelance / Remote - Europe یا Worldwide؛ شبکهٔ همکاران است، نه استخدام فعال مشخص.
+- نیاز: فارسی native/near-native، انگلیسی و آشنایی با ابزارهای دیجیتال؛ پروژه‌های احتمالی annotation، evaluation و prompt creation.
+- فرم کشور تولد، کشور محل زندگی فعلی، مدت اقامت و مجوز قانونی کار در کشور فعلی را می‌پرسد؛ اطلاعات باید واقعی باشد.
+- نرخ، زمان پرداخت و حجم پروژه نامشخص؛ فقط در صورت وجود پروژهٔ متناسب تماس می‌گیرند.
