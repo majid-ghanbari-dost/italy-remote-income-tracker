@@ -36,3 +36,11 @@
 
 
 - **Lynda (Accel Job Board):** سرنخ Persian Audio AI Trainer در منطقهٔ EMEA، پاره‌وقت/پروژه‌ای و ۲۰ دلار/ساعت تخمینی؛ Apply به LinkedIn می‌رود اما لینک فعلی 404 است و پذیرش ایتالیا تأیید نشده. [پرونده](opportunities/lynda.md)
+
+## نتایج تازه — ۲۷ دسامبر ۲۰۲۶
+- **Alignerr:** AI Chatbot Tester رسمی/LinkedIn Italy؛ ۴۰–۱۲۰ دلار/ساعت تبلیغی، ۱۰–۴۰ ساعت در هفته؛ فقط اگر امکان محدودکردن قرارداد به حداکثر ۲۰ ساعت تأیید شود. [پرونده](opportunities/A.md)
+- **OpenTrain AI:** Data Entry and Image Recognition Specialist در ایتالیا باز، کمتر از ۲۰ ساعت، ۵–۶ دلار/ساعت؛ گزینهٔ پشتیبان کم‌درآمد. SWE-Bench ۲۰ ساعت دقیق و نیازمند Python پیشرفته/تجربه production؛ Materials Science Expert نیازمند MS/PhD و شبیه‌سازی تخصصی است. [پرونده](opportunities/opentrain-ai.md)
+- **OneForma:** ۲۹ پروژهٔ باز؛ پروژه‌های Italy بررسی شدند اما جفت فارسی/انگلیسی منطبق پیدا نشد؛ SMS ایتالیا به Italian-Italy نیاز دارد. [پرونده](opportunities/oneforma.md)
+- **HirexLabs:** Bilingual Audio Contributor (Persian/English) همچنان OPEN و ایتالیا مجاز؛ تجربهٔ حرفه‌ای صوت شرط است. [پرونده](opportunities/hirexlabs.md)
+- **YO AI Labs:** Persian Team Lead، ۱۵+ ساعت و تا ۲۵ دلار/ساعت؛ شرط ۳+ سال تجربهٔ حرفه‌ای فارسی و مدرک مرتبط، بنابراین برای پروفایل فعلی مشروط/نامتناسب. [پرونده](opportunities/yo-ai-labs.md)
+- **LinkedIn signed-in:** Kalpa مشروط؛ Do IT Now دارای شرط ویژهٔ L.68/99؛ بیشتر کارت‌های بازشده تمام‌وقت/نامتناسب بودند؛ نتیجهٔ مرورگر partial بود. [پرونده](opportunities/linkedin.md)
