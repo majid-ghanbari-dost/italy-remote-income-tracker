@@ -42,3 +42,13 @@ HirexLabs می‌گوید پیمانکاران مقیم ایتالیا مالی�
 - AI Trainer Physical Sciences: https://www.hirexlabs.com/jobs/ai-trainer-physical-sciences/
 - Bilingual Audio Contributor: https://www.hirexlabs.com/jobs/bilingual-audio-contributor-persian-english/
 - Physicist Expert: https://www.hirexlabs.com/jobs/physicist-expert/
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+### Software / AI / IT & Data Generalist
+https://www.hirexlabs.com/jobs/software-ai-it-and-data-generalist/ — صفحه OPEN ROLE؛ آخرین تأیید زنده ۲۲ دسامبر؛ ایتالیا در فهرست مجاز؛ $80/h؛ حداقل ۱۰h/week؛ تجربهٔ حرفه‌ای نرم‌افزار/AI/IT و انگلیسی نوشتاری لازم؛ روش پرداخت دقیق نامشخص.
+### Physicist Talent Network
+https://www.hirexlabs.com/jobs/physicist-talent-network/ — OPEN ROLE؛ منتشرشده ۲۶ دسامبر؛ ایتالیا مجاز؛ $60–80/h؛ حداقل ۱۰h/week؛ تجربهٔ حرفه‌ای فیزیک؛ ورود به talent network تضمین پروژه نیست.
+### بازتأیید نقش‌های قبلی
+AI Trainer Physical Sciences: https://www.hirexlabs.com/jobs/ai-trainer-physical-sciences/ — $60–120/h، ایتالیا مجاز، حداقل ۱۰h/week، تجربهٔ Physics + AI Training + Programming؛ آخرین تأیید زنده ۸ دسامبر.
+Physicist Expert: https://www.hirexlabs.com/jobs/physicist-expert/ — $95/h، ایتالیا مجاز، حداقل ۱۰h/week، تجربهٔ حرفه‌ای فیزیک‌دان؛ آخرین تأیید زنده ۲۰ دسامبر.
+نقش‌ها پیمانکار مستقل‌اند؛ روش انتقال پول و قرارداد باید پیش از شروع روشن شود. شرکت اعلام می‌کند درخواست رایگان است و متقاضی هیچ هزینه‌ای نمی‌پردازد. مسئولیت مالیاتی محلی بر عهدهٔ پیمانکار است.
