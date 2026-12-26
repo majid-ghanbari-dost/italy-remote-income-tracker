@@ -20,3 +20,8 @@ Meridial به‌طور کلی پروژه‌های علوم، فیزیک، ریا
 ## منابع رسمی
 - وب‌سایت Meridial: https://www.meridial.ai/
 - پروژهٔ فارسی سه‌زبانه: https://job-boards.eu.greenhouse.io/agency/jobs/4678395101
+
+## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
+آگهی رسمی Persian Trilingual Language Specialist همچنان در Greenhouse موجود است، اما شرط الزامی آن فارسی، انگلیسی و حداقل یک زبان سوم است؛ با پروفایل اعلام‌شده سازگار نیست. بازهٔ ۶ تا ۶۵ دلار/ساعت است و نرخ نهایی بر اساس تجربه/موقعیت تعیین می‌شود.
+صفحهٔ رسمی پروژه‌های Meridial در این نوبت match عمومی مشخصی نشان نداد. شبکهٔ متخصصان یا تعداد engagementها تضمین تخصیص پروژه نیست. در A قرار نگیرد مگر زبان سوم یا پروژهٔ STEM مشخصی احراز شود.
+منابع: https://job-boards.eu.greenhouse.io/agency/jobs/4678395101 | https://www.meridial.ai/projects
