@@ -112,3 +112,12 @@ LinkedIn یک کانال کشف فرصت و انتشار آگهی است، نه 
 - **فرصت‌های مشروط برای بررسی رزومه:** Pro Integrate (AI Trainer ریاضی/آمار)، Kalpa (Software Engineer با C++/Qt و ۴ سال سابقه).
 - **موارد خارج از شرایط:** RemoExperts تمام‌وقت، Unitec تمام‌وقت/غیرریموت، SME Careers کشور/سابقه نامنطبق، Silkroute AI آمریکا/تمام‌وقت، Tonguepoint نیازمند فرانسوی، Dals آگهی 404.
 - جست‌وجوی عمومی بدون ورود به حساب انجام شد. اتصال امن حساب LinkedIn هنوز ثبت نشده؛ نتایج شخصی‌سازی‌شده، Easy Apply و آگهی‌های قابل مشاهده فقط برای اعضای واردشده ممکن است متفاوت باشند.
+
+
+### سرنخ EMEA از Accel Job Board — Lynda (۲۶ دسامبر ۲۰۲۶)
+- [صفحهٔ فهرست‌کننده](https://jobs.accel.com/companies/lynda-2/jobs/101768835-project-consultant-multilingual-audio-ai-trainer-arabic-egyptian-arabic-saudi-arabic-persian-hebrew-20-hour)
+- عنوان: Project Consultant: Multilingual Audio AI Trainer؛ زبان فارسی در فهرست است؛ Part-time / Contractor / Remote؛ منطقه EMEA؛ نرخ تبلیغی ۲۰ دلار در ساعت.
+- پرداخت واقعاً پروژه‌ای است و نرخ ساعتی صرفاً برآورد زمان است؛ ساعت و روش پرداخت نامشخص.
+- دکمهٔ Apply به LinkedIn job ID 4494978201 می‌رود، اما لینک مستقیم LinkedIn در این نوبت 404 داد. بنابراین این مورد یک سرنخ از Accel Job Board است، نه آگهی زندهٔ LinkedIn قابل درخواست.
+- ایتالیا در EMEA قرار می‌گیرد، اما پذیرش مشخص ایتالیا از سوی استخدام‌کننده تأیید نشده است.
+- **وضعیت: LEAD-BOARD / CHECK-OPEN-STATUS؛ در A فعال قرار نگیرد تا لینک درخواست زنده و پذیرش ایتالیا تأیید شود.** جزئیات در [پروندهٔ Lynda](lynda.md).
