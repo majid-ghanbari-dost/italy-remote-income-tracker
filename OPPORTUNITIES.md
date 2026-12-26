@@ -14,7 +14,7 @@
 - [OneForma](opportunities/oneforma.md) · [OpenTrain AI](opportunities/opentrain-ai.md) · [Outlier](opportunities/outlier.md) · [Preply](opportunities/preply.md)
 - [Prolific](opportunities/prolific.md) · [ProZ](opportunities/proz.md) · [RWS TrainAI](opportunities/rws-trainai.md) · [TELUS Digital](opportunities/telus-digital.md)
 - [Testlio](opportunities/testlio.md) · [TSMG](opportunities/tsmg.md) · [Upwork](opportunities/upwork.md) · [uTest](opportunities/utest.md)
-- [VoiceLine LS](opportunities/voiceline-ls.md) · [Welo Data](opportunities/welo-data.md) · [LinkedIn](opportunities/linkedin.md)
+- [VoiceLine LS](opportunities/voiceline-ls.md) · [Welo Data](opportunities/welo-data.md) · [LinkedIn](opportunities/linkedin.md) · [Lynda](opportunities/lynda.md)
 
 **LinkedIn:** از این پس منبع دائمی جست‌وجو و کشف آگهی است؛ آگهی‌ها علاوه بر پروندهٔ LinkedIn، در فایل کارفرما/پلتفرم اصلی نیز ثبت می‌شوند.
 
