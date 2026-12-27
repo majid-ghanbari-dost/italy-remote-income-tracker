@@ -49,3 +49,27 @@
 - Indeed مسدود بود و جست‌وجوی LinkedIn فقط کارت‌های اولیه را پوشش داد؛ این گزارش پایش کامل همهٔ پلتفرم‌ها نیست.
 - هیچ درخواست شغلی، پیام استخدامی یا اقدام حسابی انجام نشد.
 - هیچ هزینه‌ای برای درخواست/آزمون/آزادسازی پرداخت توصیه نمی‌شود.
+
+
+## پایش تکمیلی — ۲۷ دسامبر ۲۰۲۶ (طبق درخواست، بدون LinkedIn)
+
+### دامنه
+این نوبت LinkedIn عمداً جست‌وجو نشد. جست‌وجو و بررسی صفحات عمومی کارفرماها و پلتفرم‌های دیگر، با تمرکز بر فرصت‌های فارسی و فیزیک/AI انجام شد. این گزارش ادعای پوشش کامل همهٔ سایت‌ها را ندارد.
+
+### HirexLabs — فرصت‌های مرتبط با فیزیک
+- **AI Trainer (Physical Sciences):** [صفحهٔ رسمی](https://hirexlabs.com/jobs/ai-trainer-physical-sciences/)، صفحه با وضعیت OPEN ROLE؛ Remote، Contract، ۶۰–۱۲۰ دلار/ساعت، حداقل ۱۰ ساعت/هفته؛ ایتالیا صریحاً در کشورهای مجاز. نیازمند تجربهٔ عملی فیزیک، AI training و برنامه‌نویسی. آخرین تأیید زندهٔ درج‌شده ۸ دسامبر ۲۰۲۶ است. روش دقیق پرداخت نامشخص؛ پرداخت برای کار تأییدشده در چرخهٔ پروژه ذکر شده.
+- **Physicist Talent Network:** [صفحهٔ رسمی](https://hirexlabs.com/jobs/physicist-talent-network/)، OPEN ROLE؛ Remote، Contract، ۶۰–۸۰ دلار/ساعت، حداقل ۱۰ ساعت/هفته؛ ایتالیا صریحاً مجاز. صفحه تجربهٔ حرفه‌ای به‌عنوان فیزیک‌دان را شرط می‌کند. آخرین تأیید زندهٔ درج‌شده ۹ دسامبر ۲۰۲۶ است. روش دقیق پرداخت مشخص نیست.
+- **Physics:** [صفحهٔ رسمی](https://hirexlabs.com/jobs/physics/) صریحاً CLOSED ROLE است؛ حذف.
+- **Astrophysics / High-Energy / Plasma:** [صفحهٔ رسمی](https://hirexlabs.com/jobs/astrophysics/) باز، ایتالیا مجاز، ۴۰–۱۴۰ دلار/ساعت و حداقل ۱۰ ساعت/هفته؛ اما نیازمند تجربهٔ تخصصی اخترفیزیک/فیزیک انرژی‌بالا/پلاسما و داشتن MacBook؛ صرف مدرک فیزیک عمومی کافی نیست.
+
+### OpenTrain — راستی‌آزمایی کشور
+- **Persian/English Audio Contributor:** [صفحهٔ رسمی](https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/) ایتالیا را در فهرست کشورها نشان می‌دهد، اما همان صفحه پیام «This job is not open in your country» هم دارد. نتیجهٔ عملی: برای ایتالیا در حال حاضر قابل اقدام نیست.
+- **Persian Language Expert:** [صفحه](https://www.opentrain.ai/jobs/persian-language-ai-quality-expert--cmszsm0c8000h0ajl0hsvi3u2/) تا ۲۵ دلار/ساعت و Part-time؛ ایتالیا در فهرست کشورهای مجاز صفحه دیده نشد؛ واجدشرایط بودن مکانی تأیید نشد.
+- **Persian Team Lead:** [صفحه](https://www.opentrain.ai/jobs/persian-quality-assurance-lead--cmrd8x1lv001lnj3lbzqhyffc/) تا ۲۵ دلار/ساعت و Part-time؛ ایتالیا در فهرست کشورهای مجاز صفحه دیده نشد؛ تجربهٔ QA/رهبری فارسی نیز لازم است.
+
+### نتیجه
+- هیچ فرصت جدیدی که تمام موارد کشور، ساعات، پرداخت و تناسب سابقه را یک‌جا تأیید کند، به‌دست نیامد.
+- بهترین سرنخ برای بررسی شخصی: HirexLabs Physicist Talent Network، فقط در صورت داشتن تجربهٔ حرفه‌ای فیزیک.
+- HirexLabs AI Trainer (Physical Sciences) نیز مشروط به تجربهٔ AI training و برنامه‌نویسی است.
+- هیچ درخواست، پیام استخدامی یا اقدام حسابی انجام نشد.
+- Indeed در گزارش قبلی HTTP 401 داده بود؛ در این نوبت دوباره تلاش نشد. LinkedIn به‌درخواست کاربر کنار گذاشته شد.
