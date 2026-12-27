@@ -1,162 +1,34 @@
 # LinkedIn — منبع مستقل جست‌وجوی فرصت‌های دورکاری
 
-**آخرین جست‌وجوی واقعی:** ۲۶ دسامبر ۲۰۲۶  
-**نتیجه:** دو جست‌وجوی زندهٔ LinkedIn با فیلتر ایتالیا/۷ روز انجام شد؛ نتایج عمومی باز شدند، اما هیچ آگهی فارسی/فنی با شرایط فعلی به‌عنوان «کاملاً منطبق و تأییدشده» احراز نشد. چند مورد مشروط و نامنطبق در ادامه ثبت شده‌اند.
+**آخرین پایش واردشده:** ۲۷ دسامبر ۲۰۲۶  
+**حساب:** نشست LinkedIn در TinyFish ثبت شده و در جست‌وجوی امروز استفاده شد.  
+**بازه:** ۷ روز گذشته · محل: Italy · جست‌وجوی خواندنی، بدون Apply/Save/Message.
 
-## نقش LinkedIn در پایش
-LinkedIn یک کانال کشف فرصت و انتشار آگهی است، نه کارفرما و نه تضمین‌کنندهٔ صحت یا فعال‌بودن هر آگهی. جست‌وجو باید هم شامل آگهی‌های مستقیم LinkedIn و هم صفحات رسمی کارفرمایانی باشد که آگهی را در LinkedIn معرفی کرده‌اند.
+## نتیجهٔ جست‌وجوی واردشده
+۲۵ کارت از صفحهٔ نتایج دریافت شد؛ جست‌وجو با وضعیت success پایان یافت. بیشتر نتایج Full-time بودند و از فهرست متناسب با سقف ۲۰ ساعت حذف شدند.
 
-## جست‌وجوهای ثابت
-- Persian / Farsi AI Trainer, AI Evaluator, Data Annotator
-- Persian / Farsi Interpreter, Translator, Transcription, Content Reviewer
-- Remote IT Support, Technical Support, Help Desk, Software Tester
-- Remote Python / C# / .NET / SQL / QA / API testing
-- Part-time, Contract, Freelance, Remote — Italy / Europe / EMEA / Worldwide
+| عنوان | شرکت | محل | نوع کار | حقوق کارت | تاریخ کارت | تصمیم |
+|---|---|---|---|---|---|---|
+| Remote Data Annotation Jobs in Rome | RemoExperts | Rome | Remote، Full-time | $30–50/h | ۲ روز قبل | حذف: تمام‌وقت و کارفرمای نهایی مبهم |
+| AI-First Customer Operations Specialist | Chaberton Professionals | Italy | Remote، Full-time | €33K/year | ۴ روز قبل | حذف: تمام‌وقت |
+| Gen AI Engineer | Softwave Soluzioni & Tecnologie | Milan | Hybrid، Full-time | نامشخص | ۴ روز قبل | حذف: تمام‌وقت |
+| Technical Support Specialist | Alkemy Group | Ripalimosani | Hybrid، Full-time | €28–30K/year | ۴ روز قبل | حذف: تمام‌وقت |
+| IT Support | Lavoropiù SpA | Valenza | On-site، Full-time | €25–30K RAL | ۶ روز قبل | حذف: تمام‌وقت و حضوری |
+| AI Specialist | Leonardo | Rome | Hybrid، Full-time | €36–50K/year | ۴ روز قبل | حذف: تمام‌وقت |
+| IT Support Specialist | Bending Spoons | Milan | Hybrid، Full-time | نامشخص | ۲ روز قبل | حذف: تمام‌وقت |
+| AI Solution Specialist | Ferrero | Alba | Hybrid، Full-time | نامشخص | ۵ روز قبل | حذف: تمام‌وقت |
+| IT Support Specialist | Experis Italia | Bologna | Hybrid، Full-time | €30–38K/year | ۵ روز قبل | حذف: تمام‌وقت |
+| Artificial Intelligence Specialist | Humans.tech | Latium | Hybrid، Full-time | €28–32K/year | ۶ روز قبل | حذف: تمام‌وقت |
 
-## کنترل الزامی هر آگهی
-برای هر نتیجه این موارد ثبت شود:
-1. لینک مستقیم آگهی LinkedIn و نام دقیق شرکت/استخدام‌کننده.
-2. لینک صفحهٔ رسمی شغل در وب‌سایت کارفرما، اگر وجود دارد.
-3. تاریخ انتشار و آخرین فعالیت؛ آگهی قدیمی/منقضی جدا شود.
-4. محل مجاز انجام کار: ایتالیا، اروپا، یا کشور مشخص؛ «Remote» به‌تنهایی کافی نیست.
-5. زبان‌های الزامی، مدرک، سابقه و مهارت‌های ضروری.
-6. نوع قرارداد، ساعت هفتگی و انطباق مجموع کار با سقف ۲۰ ساعت در هفته و ۱٬۰۴۰ ساعت در سال.
-7. دستمزد، ارز، روش و زمان پرداخت، کمیسیون و زمان بدون مزد؛ موارد نامعلوم صریحاً «نامشخص» بماند.
-8. محدودیت تابعیت، مجوز کار، احراز هویت و تحریم‌ها؛ هیچ‌کدام را از روی محل آگهی حدس نزن.
-9. وضعیت اعتبارسنجی: رسمی و باز / LinkedIn-only و نیازمند تأیید / بسته / مشکوک.
+کارت‌های دیگر نیز عمدتاً Full-time، حضوری یا Hybrid بودند؛ هیچ موردی را صرفاً بر اساس عنوان مناسب، فعال یا واجد شرایط اعلام نمی‌کنیم.
 
-## قواعد ضدکلاهبرداری و کیفیت
-- نام شرکت را با وب‌سایت رسمی، دامنهٔ ایمیل و صفحهٔ شرکتی تطبیق بده.
-- استخدام‌کنندهٔ بی‌هویت، درخواست پرداخت وجه، خرید تجهیزات از فروشندهٔ معرفی‌شده، انتقال گفتگو به پیام‌رسان شخصی، وعدهٔ درآمد نامتعارف یا درخواست اطلاعات بانکی/مدارک پیش از مرحلهٔ معتبر استخدام، علامت خطر است.
-- برای درخواست شغل هیچ پولی پرداخت نشود؛ رمز، کد یک‌بارمصرف یا دسترسی از راه دور به رایانه داده نشود.
-- لینک آگهی واسطه‌ای یا LinkedIn-only به‌عنوان آگهی تأییدشدهٔ رسمی معرفی نشود.
-- هر آگهی در فایل مستقل LinkedIn ثبت شود و اگر کارفرما/پلتفرم مستقل دارد، در فایل همان وب‌سایت نیز ثبت شود.
-- هیچ محدودیت جغرافیایی، هویتی یا تحریمی با VPN، حساب شخص دیگر یا اطلاعات نادرست دور زده نشود.
+## محدودیت‌های داده
+- لینک مستقیم فقط برای یک کارت (Lavoropiù) به‌صورت کامل برگشت؛ برای کارت‌های دیگر URL خالی بود. لینک‌های گمشده حدس زده نشده‌اند.
+- شرح کامل آگهی‌ها در این مرحله باز نشده؛ جدول صرفاً اطلاعات کارت جست‌وجو است.
+- هیچ آگهی فارسی/Farsi، ترجمه، transcription یا AI Trainer با شرط روشن پاره‌وقت در این صفحهٔ نتایج دیده نشد.
+- جست‌وجو برای ۷ روز گذشته محدود بود؛ این به معنی نبود فرصت در کل LinkedIn نیست.
+- هیچ Apply، Easy Apply، Save، Follow یا Message انجام نشد.
 
-## ثبت نوبت‌ها
-در هر پایش، زیر این عنوان بخش تاریخ‌دار بساز و آگهی‌های تازه، تغییر وضعیت، حذف‌ها و لینک‌های رسمی را نگه دار. در صورت نبود فرصت واجدشرایط، نتیجهٔ منفی جست‌وجو و عبارت‌های استفاده‌شده را ثبت کن؛ از ساختن آگهی یا لینک خودداری کن.
-
-## نوبت ۲۶ دسامبر ۲۰۲۶
-این تغییر صرفاً LinkedIn را به‌عنوان منبع دائمی به روند پایش اضافه می‌کند. در این نوبت جست‌وجوی ساختاری جداگانهٔ LinkedIn اجرا نشده؛ بنابراین فعلاً آگهی جدیدی به‌عنوان فرصت قابل اقدام تأیید نمی‌شود. از نوبت بعد، نتایج LinkedIn باید طبق قواعد بالا بررسی و در همین فایل ثبت شوند.
-
-
-## نوبت واقعی پایش — ۲۶ دسامبر ۲۰۲۶
-
-### روش و میزان جست‌وجو
-- جست‌وجوی زندهٔ LinkedIn Jobs با کلیدواژه‌های Persian / Farsi / AI Trainer / Annotator / Interpreter، محل Italy و بازهٔ ۷ روز.
-- جست‌وجوی جداگانه با کلیدواژهٔ دقیق Farsi، محل Italy و بازهٔ ۷ روز.
-- در اجرای اول، صفحهٔ اول ۶۰ نتیجه بارگذاری کرد؛ نتایج نامرتبط ایتالیا از فهرست قابل اقدام حذف شدند. اجرای دوم نیز ۲۵ کارت برگرداند، اما بیشتر کارت‌ها با واژهٔ Farsi تطبیق واقعی نداشتند؛ بنابراین این دو خروجی را نباید به‌عنوان ۸۵ آگهی فارسی معتبر تفسیر کرد.
-- جست‌وجوی عمومی وب در دامنهٔ LinkedIn نیز برای بازیابی آگهی‌های مستقیم انجام شد. صفحهٔ پروفایل عمومی ارائه‌شده توسط کاربر با خطای ضدربات ۹۹۹ روبه‌رو شد؛ این به معنی نامعتبر بودن پروفایل نیست.
-- هیچ درخواست شغلی ارسال، آگهی ذخیره یا پیامی برای استخدام‌کننده فرستاده نشد.
-
-### آگهی‌های LinkedIn که متن کاملشان بازبینی شد
-
-#### ۱) Pro Integrate — AI Trainer (Mathematics & Statistics)
-- [آگهی مستقیم LinkedIn](https://it.linkedin.com/jobs/view/ai-trainer-mathematics-statistics-at-pro-integrate-4506153410)
-- محل درج‌شده: Italy؛ شرح نقش: Global / fully remote؛ قرارداد پیمانکاری.
-- پرداخت تبلیغی: معادل ۶۰ تا ۱۲۰ دلار در ساعت، بر اساس تسک پذیرفته‌شده.
-- حداقل تعهد: ۱۵ ساعت در هفته؛ در سقف ۲۰ ساعت می‌گنجد، اما فقط با احتساب همهٔ کارهای دیگر.
-- الزامات: سابقهٔ پرداخت‌شدهٔ قبلی در آموزش/ارزیابی AI، Python قوی، تخصص عمیق ریاضی/آمار/بهینه‌سازی و شواهد عمومی مهارت (کد، مقاله، نوت‌بوک، پژوهش یا بنچمارک).
-- مدرک: کارشناسی ارشد/دکتری یا سابقهٔ پژوهشی معادل ترجیح داده شده؛ مدرک کارشناسی فیزیک به‌تنهایی همهٔ شروط را ثابت نمی‌کند.
-- روش پرداخت و تاریخ پایان درخواست: نامشخص.
-- **ارزیابی:** فرصت مشروط و سطح بالا؛ تا وقتی سابقهٔ حرفه‌ای AI training و نمونه‌کار ریاضی/محاسباتی مستند وجود نداشته باشد، برای اقدام فوری مناسب نیست.
-
-#### ۲) Kalpa — Software Engineer – Data & Annotation Tools
-- [آگهی مستقیم LinkedIn](https://it.linkedin.com/jobs/view/software-engineer-%E2%80%93-data-annotation-tools-p-iva-at-kalpa-4503101142)
-- محل: Lombardia, Italy؛ نوع قرارداد: Contract با P.IVA؛ کار می‌تواند به‌صورت Remote هم انجام شود.
-- الزامات اصلی: حداقل ۴ سال تجربهٔ عملی توسعه؛ Python؛ C++ و Qt؛ SQL، مدل‌سازی داده، REST API و JSON؛ پردازش ویدئو/فریم و timestamp؛ Linux، Docker، Git و CI.
-- دستمزد و ساعت هفتگی: نامشخص.
-- **ارزیابی:** بخشی از مهارت‌های Python/SQL/API/Git با پروفایل هم‌راستاست، اما C++/Qt و ۴ سال تجربهٔ دقیق باید اثبات شود. به‌علت نبود اطلاعات ساعت/دستمزد و شرط‌های تخصصی، فعلاً سوگلی نیست.
-
-#### ۳) RemoExperts — Remote Data Annotation Jobs in Rome
-- [آگهی مستقیم LinkedIn](https://it.linkedin.com/jobs/view/remote-data-annotation-jobs-in-rome-at-remoexperts-4446725084)
-- محل: Rome؛ متن صفحه Remote، اما نوع کار Full-time است.
-- دستمزد درج‌شده: ۳۰ تا ۵۰ دلار در ساعت؛ بیش از ۲۰۰ متقاضی در صفحه نمایش داده شد.
-- الزامات: تجربهٔ متوسط تا ارشد در data annotation / QA، LLM evaluation و کار با rubric؛ روش پرداخت نامشخص.
-- در متن آگهی ارجاع به Rex.zone وجود دارد و هویت/صفحهٔ رسمی کارفرمای نهایی به‌طور مستقل تأیید نشد؛ تاریخ نمایش کارت و metadata صفحه نیز یکسان نبود.
-- **ارزیابی:** به‌علت Full-time بودن، فراتر رفتن از سقف ۲۰ ساعت و ابهام منبع/کارفرما، غیرقابل اقدام فعلی.
-
-#### ۴) Unitec S.p.A. — Etichettatore di Immagini per AI
-- [آگهی مستقیم LinkedIn](https://it.linkedin.com/jobs/view/etichettatore-di-immagini-per-ai-at-unitec-spa-4498816456)
-- محل: Lugo, Italy؛ نوع کار Full-time؛ نقش در محل دفتر اصلی شرکت معرفی شده و Remote بودن اعلام نشده است.
-- شرط‌ها: حداقل دیپلم، کار با کامپیوتر، دقت و توان تحلیلی؛ وظیفه برچسب‌گذاری تصاویر برای آموزش AI.
-- دستمزد: نامشخص؛ شرکت گفته بازه پیش از مصاحبه اول اعلام می‌شود.
-- **ارزیابی:** به‌علت تمام‌وقت بودن و نبود تأیید دورکاری، خارج از محدودهٔ این جست‌وجو.
-
-#### ۵) Persian Team Lead — SME Careers
-- [آگهی مستقیم LinkedIn](https://www.linkedin.com/jobs/view/persian-team-lead-at-sme-careers-4500018114)
-- محل کارت: United Kingdom؛ کار پیمانکاری Remote و پرداخت تا ۲۵ دلار در ساعت در منابع واسطه دیده می‌شود، اما صفحهٔ LinkedIn فهرست کشورها را برای ایتالیا تأیید نمی‌کند.
-- شرط‌های مهم: ۳+ سال تجربهٔ حرفه‌ای فارسی در نوشتن/ویرایش/ترجمه/Localization QA/AI training و سابقهٔ هدایت یا پشتیبانی تیم؛ مدرک مرتبط زبانی یا تجربهٔ معادل.
-- **ارزیابی:** ایتالیا در کشورهای مجاز تأیید نشد و سابقهٔ زبانی مدیریتی سنگین می‌خواهد؛ فعلاً حذف.
-
-#### ۶) AI Response Evaluator — Silkroute AI
-- [آگهی مستقیم LinkedIn](https://www.linkedin.com/jobs/view/ai-response-evaluator-at-silkroute-ai-4504917161)
-- صفحهٔ قابل مشاهده: Austin, Texas؛ Full-time؛ Mid-Senior؛ تاریخ صفحه ۲۵ دسامبر ۲۰۲۶.
-- پذیرش ایتالیا و قرارداد پاره‌وقت تأیید نشد؛ **غیرقابل اقدام**.
-
-#### ۷) Tonguepoint — English & French to Farsi Freelance Remote Interpreter
-- [آگهی مستقیم LinkedIn](https://www.linkedin.com/jobs/view/english-french-to-farsi-freelance-remote-interpreter-work-from-home-at-tonguepoint-4489058973)
-- نوع: Part-time؛ محل صفحه Berlin, Germany.
-- شرط زبان: فارسی + انگلیسی + فرانسوی؛ متقاضی فرانسوی نمی‌داند.
-- نرخ و پذیرش ایتالیا نامشخص؛ **به‌علت زبان سوم حذف**.
-
-#### ۸) Dals — Remote Interpreter - Farsi (Persian)
-- [لینک قدیمی آگهی LinkedIn](https://www.linkedin.com/jobs/view/remote-interpreter-farsi-persian-language-at-dals-4464332351)
-- متن آگهی پیشین، ایتالیا را در فهرست کشورهای EU مجاز، فارسی/انگلیسی و Entry-level ذکر می‌کرد.
-- در بازبینی این نوبت لینک آگهی خطای 404 داد؛ صفحهٔ رسمی Careers شرکت فقط معرفی عمومی استخدام دارد و درگاه ثبت‌نام مترجم/مفسر در دسترس است.
-- نرخ، پرداخت و وجود ظرفیت فعال مشخص نیست.
-- **ارزیابی:** سرنخ قدیمی و مشروط؛ نباید به‌عنوان آگهی فعال تأییدشده گزارش شود. پروندهٔ مستقل Dals به‌روز شده است.
-
-### نتیجهٔ جست‌وجوی LinkedIn
-- **آگهی کاملاً تأییدشده و منطبق جدید:** صفر.
-- **فرصت‌های مشروط برای بررسی رزومه:** Pro Integrate (AI Trainer ریاضی/آمار)، Kalpa (Software Engineer با C++/Qt و ۴ سال سابقه).
-- **موارد خارج از شرایط:** RemoExperts تمام‌وقت، Unitec تمام‌وقت/غیرریموت، SME Careers کشور/سابقه نامنطبق، Silkroute AI آمریکا/تمام‌وقت، Tonguepoint نیازمند فرانسوی، Dals آگهی 404.
-- جست‌وجوی عمومی بدون ورود به حساب انجام شد. اتصال امن حساب LinkedIn هنوز ثبت نشده؛ نتایج شخصی‌سازی‌شده، Easy Apply و آگهی‌های قابل مشاهده فقط برای اعضای واردشده ممکن است متفاوت باشند.
-
-
-### سرنخ EMEA از Accel Job Board — Lynda (۲۶ دسامبر ۲۰۲۶)
-- [صفحهٔ فهرست‌کننده](https://jobs.accel.com/companies/lynda-2/jobs/101768835-project-consultant-multilingual-audio-ai-trainer-arabic-egyptian-arabic-saudi-arabic-persian-hebrew-20-hour)
-- عنوان: Project Consultant: Multilingual Audio AI Trainer؛ زبان فارسی در فهرست است؛ Part-time / Contractor / Remote؛ منطقه EMEA؛ نرخ تبلیغی ۲۰ دلار در ساعت.
-- پرداخت واقعاً پروژه‌ای است و نرخ ساعتی صرفاً برآورد زمان است؛ ساعت و روش پرداخت نامشخص.
-- دکمهٔ Apply به LinkedIn job ID 4494978201 می‌رود، اما لینک مستقیم LinkedIn در این نوبت 404 داد. بنابراین این مورد یک سرنخ از Accel Job Board است، نه آگهی زندهٔ LinkedIn قابل درخواست.
-- ایتالیا در EMEA قرار می‌گیرد، اما پذیرش مشخص ایتالیا از سوی استخدام‌کننده تأیید نشده است.
-- **وضعیت: LEAD-BOARD / CHECK-OPEN-STATUS؛ در A فعال قرار نگیرد تا لینک درخواست زنده و پذیرش ایتالیا تأیید شود.** جزئیات در [پروندهٔ Lynda](lynda.md).
-
-## نوبت پایش زنده با حساب متصل — ۲۷ دسامبر ۲۰۲۶
-
-### روش
-- نشست ذخیره‌شدهٔ LinkedIn با موفقیت در TinyFish باز شد؛ جست‌وجوی واردشده با فیلتر Italy و بازهٔ ۳۰ روز انجام شد.
-- صفحهٔ نتایج بیش از ۹۹ مورد و ۳ صفحه نشان داد؛ به‌علت سقف زمان/گام مرورگر، فقط بخشی از کارت‌ها باز و تأیید شد. نتیجه «partial» است، نه پوشش کامل همهٔ نتایج.
-- هیچ Apply، Easy Apply، Save یا Message انجام نشد.
-
-### فرصت‌های قابل بررسی
-#### ۱) Kalpa — Software Engineer – Data & Annotation Tools – P.IVA
-- [آگهی مستقیم LinkedIn](https://www.linkedin.com/jobs/view/4503101142/)
-- Lombardia, Italy؛ Hybrid با امکان انجام کار Remote طبق متن آگهی؛ قرارداد P.IVA/Contract و نه Full-time؛ انتشار حدود ۵ روز قبل.
-- نرخ و ساعات هفتگی: نامشخص.
-- مهارت‌های لازم: حداقل ۴ سال توسعه، Python، C++/Qt، SQL، REST/JSON، داده‌های ویدئو/frame/timestamp، Git/CI و ابزارهای annotation؛ انگلیسی روان، ایتالیایی در متن الزام نشده.
-- **وضعیت:** CONDITIONAL؛ تا اثبات C++/Qt و ۴ سال تجربه و تأیید ساعات/نرخ وارد A فعال نشود.
-
-### نتیجهٔ کارت دیگر
-#### ۲) Do IT Now — JUNIOR ICT SUPPORT SPECIALIST (L. 68/99)
-- [آگهی LinkedIn](https://www.linkedin.com/jobs/view/4499971683/)
-- Collegno/Turin؛ Hybrid، دو روز smart working پس از آموزش؛ قرارداد موقت؛ انتشار حدود یک هفته قبل؛ حقوق ناخالص سالانهٔ درج‌شده ۲۰٬۰۰۰ تا ۲۵٬۰۰۰ یورو.
-- پشتیبانی سطح اول IT؛ انگلیسی حداقل A2؛ در کارت قید L. 68/99 (دستهٔ استخدام حمایتی) وجود دارد. شرایط اختصاصی این قانون باید احراز شود؛ بنابراین برای متقاضی بدون تأیید این شرط، **غیرقابل اقدام/نیازمند احراز ویژه**. ساعت هفتگی و الزام زبان ایتالیایی در کارت روشن نبود.
-
-### آگهی‌های بازبینی‌شده و حذف‌شده
-- Bending Spoons — IT Support Specialist: Full-time و نیازمند زبان محلی؛ [آگهی](https://www.linkedin.com/jobs/view/4505231343/).
-- Softwave — Automation Tester: تمام‌وقت و حضوری رم؛ [آگهی](https://www.linkedin.com/jobs/view/4504911061/).
-- ADENTIS — Test Analyst: تمام‌وقت و متن ایتالیایی؛ [آگهی](https://www.linkedin.com/jobs/view/4504060180/).
-- Zucchetti — Software Tester: تمام‌وقت و ایتالیایی‌محور؛ [آگهی](https://www.linkedin.com/jobs/view/4471997754/).
-- Cybertexex — Quality Control Operator (Amharic/Sinhala): کارت برچسب Part-time داشت، ولی شرح شغل صریحاً Full-time و پنج شیفت در هفته می‌گفت؛ حذف.
-  - [Amharic](https://www.linkedin.com/jobs/view/4501493650/)
-  - [Sinhala](https://www.linkedin.com/jobs/view/4499626108/)
-- Vexynta — Senior Localization QA Tester: نوع استخدام در Apply تمام‌وقت؛ [آگهی](https://www.linkedin.com/jobs/view/4505995961/).
-
-### کارت‌های شناسایی‌شده ولی بازنشده
-به علت محدودیت گام مرورگر، کارت‌های Enginium QA Tester، Abylsen Software Test Engineer، TXT Group Software Test Engineer، Deda Speed IT Junior Tester، Proconsul Functional Tester، Teoresi QA Tester، TAS Junior Tester، Akronos Software Tester، Topnetwork Software Tester، ADENTIS IT Service Support، Alkemy Technical Support، Interlem ERP Support و Iron Systems Desktop Engineer باز نشدند. هیچ‌یک را فرصت تأییدشده حساب نکنید؛ ساعات، زبان، دورکاری و شرط‌های کشور باید جداگانه بررسی شوند.
-
-### نتیجهٔ این نوبت
-- هیچ آگهی فارسی/Farsi، AI trainer، ترجمه، transcription یا interpretation در صفحات بررسی‌شدهٔ حساب‌دار ظاهر نشد.
-- یک آگهی فنی مشروط (Kalpa) و یک آگهی حمایتی با شرط اختصاصی (Do IT Now) پیدا شد.
-- جست‌وجوی حساب‌دار موفق بود، اما مرور کامل نتایج ممکن نشد.
+## نتیجه
+**فرصت جدید کاملاً منطبق و تأییدشده از LinkedIn در این نوبت: صفر.**  
+برای فرصت‌های قدیمی‌تر/مشروط مانند Kalpa و Pro Integrate به پروندهٔ A و گزارش‌های پیشین رجوع شود؛ آن‌ها در این جست‌وجوی ۷ روزه به‌عنوان فرصت تازه تأیید نشدند.
