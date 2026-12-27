@@ -1,82 +1,32 @@
-# فرصت‌های OpenTrain AI
-**آخرین بررسی:** ۲۴ دسامبر ۲۰۲۶
+# OpenTrain AI — پایش فرصت‌های فارسی و فنی
+**آخرین بررسی:** ۲۷ دسامبر ۲۰۲۶
 
-## آگهی فعال: Bilingual Audio Contributor (Persian/English)
-**لینک مستقیم آگهی:** https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/
+## صفحهٔ رسمی فرصت‌های فارسی
+https://www.opentrain.ai/jobs/language/fa/
 
-- وضعیت صفحه: Open.
-- تاریخ انتشار: ۹ نوامبر ۲۰۲۶.
-- محل انجام کار: Remote؛ ۹۵ کشور مجاز و ایتالیا صریحاً در فهرست است.
-- امکان دریافت پول: ایتالیا در فهرست رسمی کشورهای پرداخت OpenTrain نیز وجود دارد؛ پرداخت به حساب بانکی ایتالیا به نام خود فرد از طریق Stripe انجام می‌شود.
-- تابعیت ایران: آگهی بر اساس محل اقامت ایتالیا تنظیم شده و تابعیت ایرانی را جداگانه ممنوع نکرده است؛ با این حال احراز هویت و بررسی تحریم‌ها ممکن است اعمال شود. محل پروفایل باید ایتالیا و مطابق محل واقعی اقامت باشد.
-- نوع قرارداد: قرارداد مستقل، پروژهٔ کوتاه‌مدت زیر یک ماه.
-- کار: ضبط یک فایل صوتی کوتاه از روی متن، با انگلیسی دارای لهجهٔ طبیعی فارسی؛ تقلید یا جعل لهجه مجاز/مطلوب نیست.
-- زبان: فارسی و انگلیسی؛ توانایی دنبال‌کردن دستورهای نوشتاری ساده به انگلیسی.
-- تجهیزات: تلفن یا کامپیوتر و میکروفون مناسب.
-- مدرک: در آگهی الزامی نیست.
-- سابقه: ضبط صدا/گویندگی مزیت است، اما لازم نیست.
-- دستمزد: ۵۰ دلار برای هر تسک؛ صفحه می‌گوید یک ضبط حدود ۱۵ دقیقه زمان می‌برد. این یک پروژهٔ تک‌تسکی است و درآمد مستمر تضمین نمی‌کند.
-- روش پرداخت: Stripe به حساب بانکی محلیِ هم‌نام با پروفایل؛ OpenTrain از دستمزد نیروی کار کمیسیون نمی‌گیرد. هزینهٔ احتمالی تبدیل ارز یا بانک خود فرد ممکن است وجود داشته باشد.
-- تعداد ظرفیت: ۳ تا ۵ مشارکت‌کننده طبق شرح پروژه؛ ظرفیت محدود اعلام شده.
-- کارفرمای نهایی: در صفحهٔ عمومی نام شرکت مشتری نشان داده نشده؛ OpenTrain بستر بازار/پرداخت است.
+صفحه در زمان بررسی ۳ فرصت فارسی نشان می‌داد:
+1. Persian/English Audio Contributor — ۵۰ دلار/task، Remote، ساعات منعطف، منتشرشده ۹ نوامبر ۲۰۲۶.
+2. Language Expert (Persian) — تا ۲۵ دلار/ساعت، Part-time و منعطف، منتشرشده ۱۹ اوت ۲۰۲۶.
+3. Team Lead (Persian) — تا ۲۵ دلار/ساعت، Part-time و منعطف، منتشرشده ۹ ژوئیه ۲۰۲۶.
 
-**وضعیت: OPEN-VERIFIED از نظر بازبودن آگهی، پذیرش محل ایتالیا و وجود ایتالیا در فهرست پرداخت.** پذیرش نهایی فردی تابع احراز هویت است. پیش از شروع باید milestone در حساب «Active & Funded» باشد؛ پس از تکمیل، درخواست پرداخت از داخل حساب انجام شود. هیچ هزینه‌ای برای ثبت‌نام، مصاحبه، ID یا آزادسازی وجه پرداخت نشود.
+صفحهٔ دسته‌بندی به‌تنهایی پذیرش ایتالیا، وضعیت باز بودن درخواست در حساب کاربر یا روش پرداخت را ثابت نمی‌کند. فرصت‌های دوم و سوم قدیمی‌اند و باید داخل صفحهٔ هر آگهی و حساب بررسی شوند.
 
-## لینک‌های اقدام و منابع رسمی
-- صفحهٔ جزئیات و ثبت‌نام رایگان: https://www.opentrain.ai/app/job-detail/cmw9uwt6a00h508l23onorldq?utm_source=www_seo&ch=www_seo
-- آگهی عمومی: https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/
-- کشورهای پرداخت و Stripe: https://www.opentrain.ai/docs/payments/payout-country-availability/
-- روش پرداخت و کارمزد: https://www.opentrain.ai/docs/trainers/payments-payouts/
-- مقابله با کلاهبرداری: https://www.opentrain.ai/docs/trainers/faq/is-it-really-opentrain/
-- وب‌سایت: https://www.opentrain.ai/
+## لینک‌های مستقیم
+- Audio: https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/
+- Persian Language Expert: https://www.opentrain.ai/jobs/persian-language-ai-quality-expert--cmszsm0c8000h0ajl0hsvi3u2/
+- Persian Team Lead: https://www.opentrain.ai/jobs/persian-quality-assurance-lead--cmrd8x1lv001lnj3lbzqhyffc/
+- Data Entry/Image Recognition: https://www.opentrain.ai/jobs/data-entry-and-image-recognition-specialist--cmxvlest3000008l2q9zq8o2g/
+- SWE-Bench Engineer: https://www.opentrain.ai/jobs/swe-bench-task-engineer-and-evaluator--cmxzz46jb001907i7jf161fno/
 
-## بازبینی مجدد — ۲۶ دسامبر ۲۰۲۶
-آگهی Bilingual Audio Contributor (Persian/English) همچنان در صفحهٔ رسمی موجود است: https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/
-- $50 برای هر مشارکت کامل؛ Contract؛ ساعت کار در صفحه اعلام نشده؛ منتشرشده ۹ نوامبر ۲۰۲۶.
-- ایتالیا در فهرست ۹۵ کشور قابل درخواست است.
-- فارسی و انگلیسی، توانایی پیروی از دستور انگلیسی، گوشی/رایانه و میکروفون؛ سابقهٔ ضبط صدا مزیت است نه الزام.
-- ایتالیا در فهرست رسمی پرداخت است؛ پرداخت به حساب بانکی محلی هم‌نام از طریق Stripe و از داخل Settings → Payouts. OpenTrain از دستمزد trainer کمیسیون نمی‌گیرد؛ هزینهٔ بانک/تبدیل ممکن است.
-- فقط پس از دیدن milestone با وضعیت Active & Funded کار شروع شود. OpenTrain هرگز پول/کریپتو/گیفت‌کارت/رمز نمی‌خواهد و کار را به تلگرام/واتساپ منتقل نمی‌کند.
-- مدت انجام task در صفحهٔ فعلی نامشخص است؛ $50/task را نرخ ساعتی یا درآمد مستمر فرض نکنید.
-منابع: https://www.opentrain.ai/docs/payments/payout-country-availability/ | https://www.opentrain.ai/docs/trainers/payments-payouts/ | https://www.opentrain.ai/docs/trainers/faq/is-it-really-opentrain/
-
-
-## بازبینی زندهٔ تکمیلی — ۲۶ دسامبر ۲۰۲۶
-صفحهٔ آگهی رسمی https://www.opentrain.ai/jobs/persian-english-audio-contributor--cmw9uwt6a00h508l23onorldq/ باز شد و این موارد را نشان داد:
-- مبلغ ۵۰ دلار برای هر task؛ قرارداد؛ ساعت هفتگی اعلام نشده؛ تاریخ انتشار ۹ نوامبر ۲۰۲۶.
-- ایتالیا در فهرست کشورهای قابل درخواست درج شده است.
-- اما در انتهای همان صفحه پیام **“This job is not open in your country”** نیز ظاهر شد؛ این پیام با فهرست کشورها تعارض دارد.
-- بنابراین در این نوبت وضعیت واقعی درخواست از نظر کشور/حساب قابل تأیید قطعی نیست؛ ممکن است به وضعیت ورود، تنظیم کشور حساب یا بسته‌شدن ظرفیت مربوط باشد.
-- **وضعیت اصلاح‌شده: CHECK-AT-SIGNUP / COUNTRY-STATUS-CONFLICT؛ از فهرست فرصت‌های فعال قطعی خارج شود تا داخل حساب کاربر امکان درخواست برای Italy تأیید شود.**
-- پیش از هر ضبط، وجود task قابل درخواست و milestone با وضعیت Active & Funded باید در حساب بررسی شود. هیچ هزینه‌ای برای آزادسازی task یا پرداخت نباید داده شود.
-
-## فرصت‌های جدید صفحهٔ رسمی Italy — ۲۷ دسامبر ۲۰۲۶
-
+## فرصت‌های جدید غیر فارسی
 ### Data Entry and Image Recognition Specialist
-- لینک مستقیم: https://www.opentrain.ai/jobs/data-entry-and-image-recognition-specialist--cmxvlest3000008l2q9zq8o2g/
-- وضعیت صفحه: Open؛ Remote؛ ایتالیا صریحاً در فهرست کشورهای مجاز است.
-- نوع: Contract؛ Entry-level؛ منتشرشده ۲۰ دسامبر ۲۰۲۶.
-- ساعات: کمتر از ۲۰ ساعت در هفته.
-- دستمزد: ۵ تا ۶ دلار/ساعت؛ خلاصهٔ متن ۵٫۴۱ دلار/ساعت.
-- وظایف: تایپ متن از تصویر/PDF، OCR دستی، تشخیص اشیا/محصولات، ورود داده و Excel/Google Sheets.
-- زبان: انگلیسی پایه؛ سابقه لازم نیست؛ مهارت کامپیوتر/تلفن و دقت لازم است.
-- روش پرداخت/چرخه: در متن صفحهٔ بازشده مشخص نبود؛ پیش از شروع در قرارداد/حساب بررسی شود.
-- **ارزیابی:** تناسب بالا از نظر مهارت پایه و زمان؛ نرخ پایین است و حجم تسک/درآمد تضمین نشده. گزینهٔ پشتیبان، نه درآمد اصلی.
+صفحهٔ رسمی در جست‌وجوی امروز: Remote، Contract، کمتر از ۲۰ ساعت/هفته، ۵ تا ۶ دلار/ساعت، منتشرشده ۲۰ دسامبر ۲۰۲۶. وظایف OCR، ورود داده، تشخیص تصویر و صفحه‌گسترده. پذیرش ایتالیا و روش پرداخت در خروجی این نوبت به‌طور قطعی استخراج نشد؛ وضعیت **مشروط**.
 
-### SWE-Bench Task Engineer and Trainer (English)
-- لینک مستقیم: https://www.opentrain.ai/jobs/swe-bench-task-engineer-and-evaluator--cmxzz46jb001907i7jf161fno/
-- وضعیت: صفحهٔ Open؛ Remote Worldwide؛ Contract؛ منتشرشده ۲۳ دسامبر ۲۰۲۶.
-- ساعات: ۲۰ ساعت در هفته، ۴ ساعت overlap با PST و حداقل ۴ ساعت در روز؛ مدت ۴ تا ۸ هفته.
-- دستمزد: ۲۰ دلار/ساعت.
-- الزامات: انگلیسی حرفه‌ای؛ Python پیشرفته؛ تجربهٔ حرفه‌ای توسعه و نگهداری نرم‌افزار production در repoهای موجود؛ Git/GitHub، test frameworks، automation و CI؛ مدرک کارشناسی/ارشد CS، Software Engineering یا رشتهٔ فنی مرتبط.
-- درخواست ابتدا از OpenTrain و سپس فرم شرکت استخدام‌کننده است؛ هویت شرکت نهایی و روش پرداخت در صفحهٔ عمومی روشن نبود.
-- **ارزیابی:** از نظر سقف زمان دقیقاً ۲۰ ساعت است، اما هیچ ظرفیت زمانی برای کار دیگر باقی نمی‌گذارد. صلاحیت Python پیشرفته/production و مدرک مرتبط باید اثبات شود؛ در غیر این صورت اقدام نکنید.
+### SWE-Bench Task Engineer and Trainer
+Remote Worldwide، Contract، ۲۰ ساعت/هفته، ۲۰ دلار/ساعت، ۴ تا ۸ هفته، منتشرشده ۲۳ دسامبر ۲۰۲۶. Python پیشرفته، تجربهٔ حرفه‌ای production، Git/GitHub، تست و CI و مدرک فنی مرتبط لازم است. شرکت استخدام‌کننده و روش پرداخت نامشخص؛ وضعیت **مشروط** و دقیقاً سقف ساعات را پر می‌کند.
 
-### Materials Science Expert — رد به علت شرط مدرک/تجربه
-- لینک: https://www.opentrain.ai/jobs/materials-science-expert--cmy3x4xzo000108jto24gpl0t/
-- ایتالیا مجاز، حدود ۱۵ ساعت/هفته، ۴۵ دلار/task، انتشار ۲۶ دسامبر ۲۰۲۶.
-- شرط MS/PhD در Materials Science/Metallurgy یا زمینهٔ مهندسی مرتبط با کار جدی در مواد؛ تجربهٔ واقعی شبیه‌سازی با LAMMPS، Quantum ESPRESSO، pymatgen یا FEniCSx و Python قوی.
-- کارشناسی فیزیک به‌تنهایی این شرط‌ها را برآورده نمی‌کند؛ در فهرست اقدام قرار نگیرد.
-
-### وضعیت قبلی Persian/English Audio
-تعارض قبلی بین درج ایتالیا در فهرست کشورها و پیام «This job is not open in your country» همچنان حل نشده؛ تا تأیید داخل حساب، CHECK-AT-SIGNUP باقی می‌ماند.
+## قواعد ایمنی
+- هیچ هزینه‌ای برای ثبت‌نام، آزمون یا آزادسازی پرداخت ندهید.
+- پیش از کار، milestone را با وضعیت Active & Funded بررسی کنید.
+- کشور، روش پرداخت و احراز هویت را در حساب خود متقاضی تأیید کنید.
+- هرگز زمان onboarding و آزمون را از سقف ۲۰ ساعت خارج نکنید.
